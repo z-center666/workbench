@@ -1,12 +1,28 @@
-// 自动生成于 2026-11-28 23:17:04
+// 自动生成于 2026-11-29 05:18:53
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-11-28",
-  "time": "23:17",
-  "weekday": "周六",
+  "date": "2026-11-29",
+  "time": "05:18",
+  "weekday": "周日",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, Gemini, OpenAI, 大模型, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, Gemini, OpenAI, 大模型, 智能体。",
   "items": [
+    {
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "link": "https://www.qbitai.com/2026/11/513627.html",
+      "description": "怕是要被Claude给搅黄了",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sun, 29 Nov 2026 04:20:03 +0000"
+    },
+    {
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "link": "https://www.qbitai.com/2026/11/513611.html",
+      "description": "马斯克：亟需反内鬼机制",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sun, 29 Nov 2026 03:30:12 +0000"
+    },
     {
       "title": "200亿美元…史上最贵AI自媒体",
       "link": "https://www.qbitai.com/2026/11/513577.html",
@@ -32,20 +48,28 @@ var NEWS_DATA = {
       "pub_date": "Sat, 28 Nov 2026 14:12:50 +0000"
     },
     {
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "link": "https://www.qbitai.com/2026/11/513507.html",
-      "description": "这还只是热身",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sat, 28 Nov 2026 12:53:02 +0000"
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 29 Nov 2026 10:00:00 GMT"
     },
     {
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "link": "https://www.qbitai.com/2026/11/513463.html",
-      "description": "为了证明黎曼猜想，他已经准备了十几年",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sat, 28 Nov 2026 12:25:48 +0000"
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 29 Nov 2026 10:00:00 GMT"
+    },
+    {
+      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "link": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 29 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
@@ -62,30 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Sat, 28 Nov 2026 10:00:00 GMT"
-    },
-    {
-      "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
-      "link": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 27 Nov 2026 19:56:26 GMT"
-    },
-    {
-      "title": "“观测未来大会”前瞻 | AI 时代，可观测性将迎来怎样的进化？",
-      "link": "https://www.infoq.cn/article/deKZOTSuqBy0T3VYMpTE?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 27 Nov 2026 18:53:18 GMT"
-    },
-    {
-      "title": "如何让Agent 记得住、查得准、改得对？",
-      "link": "https://www.infoq.cn/article/DUG6LEgK9Vi4sGy6QYTW?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 27 Nov 2026 17:25:02 GMT"
     },
     {
       "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
