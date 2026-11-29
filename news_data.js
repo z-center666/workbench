@@ -1,12 +1,44 @@
-// 自动生成于 2026-11-29 05:18:53
+// 自动生成于 2026-11-29 14:57:38
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-11-29",
-  "time": "05:18",
+  "time": "14:57",
   "weekday": "周日",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, Gemini, OpenAI, 大模型, 智能体。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, OpenAI, 智能体, Agent。",
   "items": [
+    {
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "link": "https://www.qbitai.com/2026/11/513767.html",
+      "description": "辍学并加入AI实验室",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sun, 29 Nov 2026 14:27:27 +0000"
+    },
+    {
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "link": "https://www.qbitai.com/2026/11/513753.html",
+      "description": "",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sun, 29 Nov 2026 14:27:14 +0000"
+    },
+    {
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "link": "https://www.qbitai.com/2026/11/513721.html",
+      "description": "",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sun, 29 Nov 2026 06:48:54 +0000"
+    },
+    {
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "link": "https://www.qbitai.com/2026/11/513695.html",
+      "description": "",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sun, 29 Nov 2026 06:37:47 +0000"
+    },
     {
       "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
       "link": "https://www.qbitai.com/2026/11/513627.html",
@@ -14,38 +46,6 @@ var NEWS_DATA = {
       "source": "量子位",
       "category": "AI",
       "pub_date": "Sun, 29 Nov 2026 04:20:03 +0000"
-    },
-    {
-      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-      "link": "https://www.qbitai.com/2026/11/513611.html",
-      "description": "马斯克：亟需反内鬼机制",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sun, 29 Nov 2026 03:30:12 +0000"
-    },
-    {
-      "title": "200亿美元…史上最贵AI自媒体",
-      "link": "https://www.qbitai.com/2026/11/513577.html",
-      "description": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sat, 28 Nov 2026 14:38:56 +0000"
-    },
-    {
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "link": "https://www.qbitai.com/2026/11/513555.html",
-      "description": "这两天转投Gemini的有福了！",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sat, 28 Nov 2026 14:29:15 +0000"
-    },
-    {
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "link": "https://www.qbitai.com/2026/11/513535.html",
-      "description": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sat, 28 Nov 2026 14:12:50 +0000"
     },
     {
       "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
