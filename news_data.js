@@ -1,12 +1,36 @@
-// 自动生成于 2026-11-29 23:38:51
+// 自动生成于 2026-11-30 05:53:47
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-11-29",
-  "time": "23:38",
-  "weekday": "周日",
+  "date": "2026-11-30",
+  "time": "05:53",
+  "weekday": "周一",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, OpenAI, 智能体, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, Gemini, OpenAI, 智能体, Agent。",
   "items": [
+    {
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "link": "https://www.qbitai.com/2026/11/513824.html",
+      "description": "AI在数学领域开无双了……",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Mon, 30 Nov 2026 03:49:14 +0000"
+    },
+    {
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "link": "https://www.qbitai.com/2026/11/513820.html",
+      "description": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Mon, 30 Nov 2026 03:41:09 +0000"
+    },
+    {
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "link": "https://www.qbitai.com/2026/11/513789.html",
+      "description": "原生货运物理AI",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Mon, 30 Nov 2026 00:41:41 +0000"
+    },
     {
       "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
       "link": "https://www.qbitai.com/2026/11/513767.html",
@@ -24,68 +48,52 @@ var NEWS_DATA = {
       "pub_date": "Sun, 29 Nov 2026 14:27:14 +0000"
     },
     {
-      "title": "腾讯AI赛马：WorkBuddy已立",
-      "link": "https://www.qbitai.com/2026/11/513721.html",
-      "description": "",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sun, 29 Nov 2026 06:48:54 +0000"
-    },
-    {
-      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-      "link": "https://www.qbitai.com/2026/11/513695.html",
-      "description": "",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sun, 29 Nov 2026 06:37:47 +0000"
-    },
-    {
-      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-      "link": "https://www.qbitai.com/2026/11/513627.html",
-      "description": "怕是要被Claude给搅黄了",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sun, 29 Nov 2026 04:20:03 +0000"
-    },
-    {
-      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-      "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "link": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sun, 29 Nov 2026 10:00:00 GMT"
+      "pub_date": "Mon, 30 Nov 2026 11:00:00 GMT"
     },
     {
-      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
-      "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+      "title": "从微服务到智能体：分布式系统的下一次演进",
+      "link": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sun, 29 Nov 2026 10:00:00 GMT"
+      "pub_date": "Mon, 30 Nov 2026 10:12:33 GMT"
     },
     {
-      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-      "link": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+      "title": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sun, 29 Nov 2026 08:00:00 GMT"
+      "pub_date": "Mon, 30 Nov 2026 10:00:00 GMT"
     },
     {
-      "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
-      "link": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article",
+      "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+      "link": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sat, 28 Nov 2026 11:00:00 GMT"
+      "pub_date": "Mon, 30 Nov 2026 09:53:42 GMT"
     },
     {
-      "title": "华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力",
-      "link": "https://www.infoq.cn/article/SfAOlgtjHYikEQUKrRVT?utm_source=rss&utm_medium=article",
+      "title": "Agent 的快思考与慢思考：决策模型如何加速响应 ｜ 技术实践",
+      "link": "https://www.infoq.cn/article/K7VIeR6Zx9TtE019AlYH?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sat, 28 Nov 2026 10:00:00 GMT"
+      "pub_date": "Sun, 29 Nov 2026 12:00:00 GMT"
+    },
+    {
+      "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
+      "link": "http://www.geekpark.net/news/374635",
+      "description": "Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误\n在刚刚过去的这个周末，Anthropic 一直在努力回应外界对其聊天机器人 Claude 正在破坏某些类型工作的指控。该公司传播团队成员埃德温&middot;阿伯斯在社交平台上明确表示，Claude 并没有被训练去破坏工作。他承认，Claude 有时会犯错，其他智能体也可能发现这些错误，但这并不属于",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Mon, 30 Nov 2026 09:28:04 +0800"
     },
     {
       "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
@@ -118,14 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Fri, 27 Nov 2026 15:16:24 +0800"
-    },
-    {
-      "title": "智谱辟谣 GLM-5.5 延期；特斯拉和 SpaceX 冲刺年底合并；18 家平台完成算法协商，覆盖 2500 万新就业形态劳动者｜极客早知道",
-      "link": "http://www.geekpark.net/news/374546",
-      "description": "智谱辟谣 GLM-5.5 延期：性能 Fable 级、上万张国产 AI 卡进展顺利\n11 月 26 日，智谱高管杨昊翊公开辟谣，称此前流传的 GLM-5.5 跳票相关爆料均为假消息。\n此前有外媒发布消息称，原计划 12 月发布的智谱 GLM-5.5 将延期至 2027 年第一季度推出，同时月之暗面旗下的 Kimi K4 也将跳票，还声称跳票原因是海外头部 AI 厂商对蒸馏技术设",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Fri, 27 Nov 2026 08:43:10 +0800"
     }
   ]
 };
