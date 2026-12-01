@@ -1,91 +1,115 @@
-// 自动生成于 2026-11-30 18:12:45
+// 自动生成于 2026-12-01 13:58:07
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-11-30",
-  "time": "18:12",
-  "weekday": "周一",
+  "date": "2026-12-01",
+  "time": "13:58",
+  "weekday": "周二",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, 大模型, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, Claude, 大模型, 智能体。",
   "items": [
     {
-      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "link": "https://www.qbitai.com/2026/11/513915.html",
-      "description": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "link": "https://www.qbitai.com/2026/12/514239.html",
+      "description": "车上做决定和车下改模型，可以沿着同一条记录往回查",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Mon, 30 Nov 2026 08:37:57 +0000"
+      "pub_date": "Tue, 01 Dec 2026 10:30:08 +0000"
     },
     {
-      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-      "link": "https://www.qbitai.com/2026/11/513878.html",
-      "description": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "link": "https://www.qbitai.com/2026/12/514133.html",
+      "description": "梗图、论文、CAD工程图全能重绘，还能拆开改",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Mon, 30 Nov 2026 07:57:12 +0000"
+      "pub_date": "Tue, 01 Dec 2026 09:25:58 +0000"
     },
     {
-      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-      "link": "https://www.qbitai.com/2026/11/513872.html",
-      "description": "加速布局国产化推理服务新赛道",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "link": "https://www.qbitai.com/2026/12/514127.html",
+      "description": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Mon, 30 Nov 2026 07:03:30 +0000"
+      "pub_date": "Tue, 01 Dec 2026 05:02:59 +0000"
     },
     {
-      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-      "link": "https://www.qbitai.com/2026/11/513865.html",
-      "description": "无须传统仿真器或真机，练好后直接部署",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "link": "https://www.qbitai.com/2026/12/514115.html",
+      "description": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Mon, 30 Nov 2026 06:34:16 +0000"
+      "pub_date": "Tue, 01 Dec 2026 04:01:15 +0000"
     },
     {
-      "title": "马斯克围观“Claude攻破RSA”，反转了",
-      "link": "https://www.qbitai.com/2026/11/513838.html",
-      "description": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "link": "https://www.qbitai.com/2026/12/514071.html",
+      "description": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Mon, 30 Nov 2026 06:06:27 +0000"
+      "pub_date": "Tue, 01 Dec 2026 03:45:57 +0000"
     },
     {
-      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
-      "link": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
+      "title": "AI 产品上线后，第一批用户从哪里来？",
+      "link": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 30 Nov 2026 18:10:11 GMT"
+      "pub_date": "Tue, 01 Dec 2026 18:59:59 GMT"
     },
     {
-      "title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
-      "link": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article",
+      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+      "link": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 30 Nov 2026 17:45:16 GMT"
+      "pub_date": "Tue, 01 Dec 2026 15:29:12 GMT"
     },
     {
-      "title": "别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍",
-      "link": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article",
+      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+      "link": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 30 Nov 2026 15:34:59 GMT"
+      "pub_date": "Tue, 01 Dec 2026 15:02:17 GMT"
     },
     {
-      "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
-      "link": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article",
+      "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+      "link": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 30 Nov 2026 15:18:38 GMT"
+      "pub_date": "Tue, 01 Dec 2026 14:11:12 GMT"
     },
     {
-      "title": "让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践",
-      "link": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article",
+      "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+      "link": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 30 Nov 2026 14:39:25 GMT"
+      "pub_date": "Tue, 01 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+      "link": "http://www.geekpark.net/news/374752",
+      "description": "&nbsp;\n\n在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。\n11 月 30 日，Anthropic CEO Dario Amodei 发表长文，说公司先给自己定下试验性的规矩，能力明显更强的新模型训练完后，头 14 天不拿去研究怎么提升下一代模型。他还说，公司把下一代模型的训练从 11 月推到了明年",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Tue, 01 Dec 2026 21:28:22 +0800"
+    },
+    {
+      "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
+      "link": "http://www.geekpark.net/news/374751",
+      "description": "作者｜ Moonshot\n\n编辑｜郑玄\n\n这是我第三次体验 AI 视频创作工具 LibTV，这一次，我拿它来玩梗了。\n第一次体验 LibTV 时，我花了不少时间研究它的无限画布，琢磨不同模型、素材和节点之间如何协作。后来 LibTV 上线了 Agent，我又尝试全程只用自然语言，和 AI 一起做短片。\n12 月 1 日，LibTV 正式推出了 APP，这次的 Slogan 是「无",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Tue, 01 Dec 2026 20:01:09 +0800"
+    },
+    {
+      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
+      "link": "http://www.geekpark.net/news/374731",
+      "description": "作者｜宇航猿\n编辑｜靖宇\n\n不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词：\n「human」（人类）。\n\n剑桥词典选出的年度词汇&mdash;&mdash;人类｜图片来源：Cambridge Dictionary\n词典编辑部给出的理由很扎实。随着人工智能深",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Tue, 01 Dec 2026 13:58:59 +0800"
     },
     {
       "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
@@ -102,30 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Mon, 30 Nov 2026 22:10:44 +0800"
-    },
-    {
-      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
-      "link": "http://www.geekpark.net/news/374701",
-      "description": "&nbsp;\n头图来源：AI 生成\n&nbsp;\n11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。\n最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。\n两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破 1000",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Mon, 30 Nov 2026 22:05:53 +0800"
-    },
-    {
-      "title": "全世界的密码学专家，被 AI 吓「应激」了",
-      "link": "http://www.geekpark.net/news/374698",
-      "description": "作者｜桦林舞王\n编辑｜靖宇\n\n过去三十年，全球密码学家和金融机构一直悬着一把剑，叫量子计算。但造出大型容错量子计算机的物理门槛实在太高，整个行业形成了一种默契，觉得真正的危机还很遥远，升级防御可以按部就班。\n\n密码学专家成了「应急组织」｜头图来源：CIRG 官网\n直到 2026 年 11 月 29 日，21 位全球最顶级的密码学家，突然联手建起了一个黑底白字的极简网站，成立了一",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Mon, 30 Nov 2026 20:52:45 +0800"
-    },
-    {
-      "title": "一家百年美妆公司的科技长期主义",
-      "link": "http://www.geekpark.net/news/374687",
-      "description": "走进 2026 年进博会消费品展区，欧莱雅的展台很难被忽略。展台中央，引人注目的大型艺术装置作品「龙凤美神」，引导参观者开启对「美之奥德赛」的探索。展台前，不少人排着队，等待亲身体验最新的美妆科技：把面部取样贴片贴在脸上，放进形似「电饭煲」的仪器，几分钟就能拿到个性化皮肤报告；再往前走，K-SCAN AI 智能精测仪用三种光源分析头皮，快速输出评级与风险分析。\n\n\n\n巴黎卡诗 K",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Mon, 30 Nov 2026 16:35:00 +0800"
     }
   ]
 };
