@@ -1,12 +1,44 @@
-// 自动生成于 2026-12-01 13:58:07
+// 自动生成于 2026-12-02 14:50:25
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-01",
-  "time": "13:58",
-  "weekday": "周二",
+  "date": "2026-12-02",
+  "time": "14:50",
+  "weekday": "周三",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, Claude, 大模型, 智能体。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, DeepSeek, 大模型, 智能体, Agent。",
   "items": [
+    {
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "description": "万亿参数，2200 Token/s",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000"
+    },
+    {
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "description": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 02 Dec 2026 06:04:44 +0000"
+    },
+    {
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "link": "https://www.qbitai.com/2026/12/514391.html",
+      "description": "12月9日，锁定MEET2027智能未来大会",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 02 Dec 2026 03:17:08 +0000"
+    },
+    {
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "link": "https://www.qbitai.com/2026/12/514331.html",
+      "description": "明年要把72颗Rubin送进太空",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 02 Dec 2026 00:05:16 +0000"
+    },
     {
       "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
       "link": "https://www.qbitai.com/2026/12/514239.html",
@@ -16,76 +48,60 @@ var NEWS_DATA = {
       "pub_date": "Tue, 01 Dec 2026 10:30:08 +0000"
     },
     {
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "link": "https://www.qbitai.com/2026/12/514133.html",
-      "description": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 01 Dec 2026 09:25:58 +0000"
-    },
-    {
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "link": "https://www.qbitai.com/2026/12/514127.html",
-      "description": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 01 Dec 2026 05:02:59 +0000"
-    },
-    {
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "link": "https://www.qbitai.com/2026/12/514115.html",
-      "description": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 01 Dec 2026 04:01:15 +0000"
-    },
-    {
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "link": "https://www.qbitai.com/2026/12/514071.html",
-      "description": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 01 Dec 2026 03:45:57 +0000"
-    },
-    {
-      "title": "AI 产品上线后，第一批用户从哪里来？",
-      "link": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "link": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 01 Dec 2026 18:59:59 GMT"
+      "pub_date": "Wed, 02 Dec 2026 19:47:37 GMT"
     },
     {
-      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
-      "link": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
+      "title": "云计算的客户，正在从人变成 Agent",
+      "link": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 01 Dec 2026 15:29:12 GMT"
+      "pub_date": "Wed, 02 Dec 2026 19:39:57 GMT"
     },
     {
-      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
-      "link": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 01 Dec 2026 15:02:17 GMT"
+      "pub_date": "Wed, 02 Dec 2026 19:27:38 GMT"
     },
     {
-      "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
-      "link": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+      "link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 01 Dec 2026 14:11:12 GMT"
+      "pub_date": "Wed, 02 Dec 2026 17:48:08 GMT"
     },
     {
-      "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
-      "link": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article",
+      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
+      "link": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 01 Dec 2026 14:00:00 GMT"
+      "pub_date": "Wed, 02 Dec 2026 17:04:31 GMT"
+    },
+    {
+      "title": "机器人开始求签了，年轻人还想让它干点什么？",
+      "link": "http://www.geekpark.net/news/374784",
+      "description": "具身智能正在从「少数人的玩具」，走向大众应用。作者｜Li Yuan编辑｜郑玄神明会眷顾机械臂吗？在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬上桌面，让机械臂掷下一对月牙形的杯筊。一阴一阳，就算得到神明应允。两人还准备了签筒，想把求签的流程也交给机器人。人用手晃一",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Wed, 02 Dec 2026 12:16:32 +0800"
+    },
+    {
+      "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
+      "link": "http://www.geekpark.net/news/374758",
+      "description": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射\n英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。\nKyber Galaxy 搭载英伟达 Rubin GPU 和 36 颗 Vera",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Wed, 02 Dec 2026 08:26:51 +0800"
     },
     {
       "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
@@ -110,22 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Tue, 01 Dec 2026 13:58:59 +0800"
-    },
-    {
-      "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
-      "link": "http://www.geekpark.net/news/374702",
-      "description": "头图来源： AI 生成\n&nbsp;\n4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。\n据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。\n在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Mon, 30 Nov 2026 22:14:42 +0800"
-    },
-    {
-      "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
-      "link": "http://www.geekpark.net/news/374703",
-      "description": "&nbsp;\n头图来源：智谱\n&nbsp;\n近日，智谱发布了新一代旗舰大模型 GLM-5.4。这一次，模型迭代的逻辑和过去有所不同。\n前两年，每一代新模型发布，讲的大多是一个关于模型能力的故事：更大的参数、更高的跑分，以及新的能力边界。而 GLM-5.4 的核心变化却是在底层架构&mdash;&mdash;智谱首次在 750B 级旗舰基座上落地 Loop Transformer",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Mon, 30 Nov 2026 22:10:44 +0800"
     }
   ]
 };
