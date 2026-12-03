@@ -1,12 +1,44 @@
-// 自动生成于 2026-12-02 14:50:25
+// 自动生成于 2026-12-03 19:16:32
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-02",
-  "time": "14:50",
-  "weekday": "周三",
+  "date": "2026-12-03",
+  "time": "19:16",
+  "weekday": "周四",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, DeepSeek, 大模型, 智能体, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: DeepSeek, OpenAI, 大模型, 智能体, Agent。",
   "items": [
+    {
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "link": "https://www.qbitai.com/2026/12/514545.html",
+      "description": "AI数据行业的游戏规则变了",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000"
+    },
+    {
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "link": "https://www.qbitai.com/2026/12/514522.html",
+      "description": "人类不在，AI先替老马小播（ber）一会儿～",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 02 Dec 2026 13:14:04 +0000"
+    },
+    {
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "link": "https://www.qbitai.com/2026/12/514512.html",
+      "description": "一次性看懂中国人工智能的全貌",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 02 Dec 2026 09:03:48 +0000"
+    },
+    {
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "link": "https://www.qbitai.com/2026/12/514476.html",
+      "description": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 02 Dec 2026 06:36:55 +0000"
+    },
     {
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
       "link": "https://www.qbitai.com/2026/12/514404.html",
@@ -16,76 +48,60 @@ var NEWS_DATA = {
       "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000"
     },
     {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "link": "https://www.qbitai.com/2026/12/514400.html",
-      "description": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Wed, 02 Dec 2026 06:04:44 +0000"
-    },
-    {
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "link": "https://www.qbitai.com/2026/12/514391.html",
-      "description": "12月9日，锁定MEET2027智能未来大会",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Wed, 02 Dec 2026 03:17:08 +0000"
-    },
-    {
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "link": "https://www.qbitai.com/2026/12/514331.html",
-      "description": "明年要把72颗Rubin送进太空",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Wed, 02 Dec 2026 00:05:16 +0000"
-    },
-    {
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "link": "https://www.qbitai.com/2026/12/514239.html",
-      "description": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 01 Dec 2026 10:30:08 +0000"
-    },
-    {
-      "title": "Quick BI 数据分析智能体的可靠工程实践",
-      "link": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 02 Dec 2026 19:47:37 GMT"
+      "pub_date": "Thu, 03 Dec 2026 21:47:44 GMT"
     },
     {
-      "title": "云计算的客户，正在从人变成 Agent",
-      "link": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article",
+      "title": "企业 AI 的下一场硬仗，在数据层",
+      "link": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 02 Dec 2026 19:39:57 GMT"
+      "pub_date": "Thu, 03 Dec 2026 21:42:25 GMT"
     },
     {
-      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
-      "link": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
+      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "link": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 02 Dec 2026 19:27:38 GMT"
+      "pub_date": "Thu, 03 Dec 2026 18:34:15 GMT"
     },
     {
-      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
-      "link": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
+      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+      "link": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 02 Dec 2026 17:48:08 GMT"
+      "pub_date": "Thu, 03 Dec 2026 15:33:59 GMT"
     },
     {
-      "title": "技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完",
-      "link": "https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article",
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "link": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 02 Dec 2026 17:04:31 GMT"
+      "pub_date": "Thu, 03 Dec 2026 14:49:52 GMT"
+    },
+    {
+      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "link": "http://www.geekpark.net/news/374844",
+      "description": "作者｜Cynthia\n编辑｜靖宇\n\n如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。\n过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困惑于相同的问题：工具买了，代码生成速度提上去了，为什么真实的业务交付效率没涨多",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Thu, 03 Dec 2026 14:08:50 +0800"
+    },
+    {
+      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
+      "link": "http://www.geekpark.net/news/374816",
+      "description": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量\n\n12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。\n根据 DeepSeek",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Thu, 03 Dec 2026 08:49:32 +0800"
     },
     {
       "title": "机器人开始求签了，年轻人还想让它干点什么？",
@@ -110,22 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Tue, 01 Dec 2026 21:28:22 +0800"
-    },
-    {
-      "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
-      "link": "http://www.geekpark.net/news/374751",
-      "description": "作者｜ Moonshot\n\n编辑｜郑玄\n\n这是我第三次体验 AI 视频创作工具 LibTV，这一次，我拿它来玩梗了。\n第一次体验 LibTV 时，我花了不少时间研究它的无限画布，琢磨不同模型、素材和节点之间如何协作。后来 LibTV 上线了 Agent，我又尝试全程只用自然语言，和 AI 一起做短片。\n12 月 1 日，LibTV 正式推出了 APP，这次的 Slogan 是「无",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Tue, 01 Dec 2026 20:01:09 +0800"
-    },
-    {
-      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
-      "link": "http://www.geekpark.net/news/374731",
-      "description": "作者｜宇航猿\n编辑｜靖宇\n\n不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词：\n「human」（人类）。\n\n剑桥词典选出的年度词汇&mdash;&mdash;人类｜图片来源：Cambridge Dictionary\n词典编辑部给出的理由很扎实。随着人工智能深",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Tue, 01 Dec 2026 13:58:59 +0800"
     }
   ]
 };
