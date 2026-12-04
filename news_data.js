@@ -1,91 +1,99 @@
-// 自动生成于 2026-12-03 19:16:32
+// 自动生成于 2026-12-04 12:42:54
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-03",
-  "time": "19:16",
-  "weekday": "周四",
+  "date": "2026-12-04",
+  "time": "12:42",
+  "weekday": "周五",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: DeepSeek, OpenAI, 大模型, 智能体, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, DeepSeek, OpenAI, 智能体, Agent。",
   "items": [
     {
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "link": "https://www.qbitai.com/2026/12/514545.html",
-      "description": "AI数据行业的游戏规则变了",
+      "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+      "link": "https://www.qbitai.com/2026/12/515055.html",
+      "description": "全日制博士生可获18万/年助学金",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Thu, 03 Dec 2026 06:41:33 +0000"
+      "pub_date": "Fri, 04 Dec 2026 10:29:44 +0000"
     },
     {
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "link": "https://www.qbitai.com/2026/12/514522.html",
-      "description": "人类不在，AI先替老马小播（ber）一会儿～",
+      "title": "坏了，现在连OpenAI也融不到钱了。。。",
+      "link": "https://www.qbitai.com/2026/12/515022.html",
+      "description": "",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 02 Dec 2026 13:14:04 +0000"
+      "pub_date": "Fri, 04 Dec 2026 07:51:25 +0000"
     },
     {
-      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-      "link": "https://www.qbitai.com/2026/12/514512.html",
-      "description": "一次性看懂中国人工智能的全貌",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "link": "https://www.qbitai.com/2026/12/515018.html",
+      "description": "",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 02 Dec 2026 09:03:48 +0000"
+      "pub_date": "Fri, 04 Dec 2026 06:37:47 +0000"
     },
     {
-      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-      "link": "https://www.qbitai.com/2026/12/514476.html",
-      "description": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "link": "https://www.qbitai.com/2026/12/514978.html",
+      "description": "全组共用一个AI同事，超丝滑！",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 02 Dec 2026 06:36:55 +0000"
-    },
-    {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "link": "https://www.qbitai.com/2026/12/514404.html",
-      "description": "万亿参数，2200 Token/s",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Wed, 02 Dec 2026 06:22:10 +0000"
-    },
-    {
-      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-      "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 03 Dec 2026 21:47:44 GMT"
-    },
-    {
-      "title": "企业 AI 的下一场硬仗，在数据层",
-      "link": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 03 Dec 2026 21:42:25 GMT"
-    },
-    {
-      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
-      "link": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 03 Dec 2026 18:34:15 GMT"
-    },
-    {
-      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
-      "link": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 03 Dec 2026 15:33:59 GMT"
+      "pub_date": "Fri, 04 Dec 2026 06:30:35 +0000"
     },
     {
       "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "link": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article",
+      "link": "https://www.qbitai.com/2026/12/514926.html",
+      "description": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Fri, 04 Dec 2026 03:57:24 +0000"
+    },
+    {
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 03 Dec 2026 14:49:52 GMT"
+      "pub_date": "Fri, 04 Dec 2026 18:11:03 GMT"
+    },
+    {
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Fri, 04 Dec 2026 17:21:24 GMT"
+    },
+    {
+      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+      "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Fri, 04 Dec 2026 16:16:12 GMT"
+    },
+    {
+      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+      "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Fri, 04 Dec 2026 15:17:03 GMT"
+    },
+    {
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Fri, 04 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
+      "link": "http://www.geekpark.net/news/374873",
+      "description": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片\n12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Fri, 04 Dec 2026 08:48:00 +0800"
     },
     {
       "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
@@ -118,14 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Wed, 02 Dec 2026 08:26:51 +0800"
-    },
-    {
-      "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
-      "link": "http://www.geekpark.net/news/374752",
-      "description": "&nbsp;\n\n在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。\n11 月 30 日，Anthropic CEO Dario Amodei 发表长文，说公司先给自己定下试验性的规矩，能力明显更强的新模型训练完后，头 14 天不拿去研究怎么提升下一代模型。他还说，公司把下一代模型的训练从 11 月推到了明年",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Tue, 01 Dec 2026 21:28:22 +0800"
     }
   ]
 };
