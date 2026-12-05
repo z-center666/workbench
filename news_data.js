@@ -1,28 +1,12 @@
-// 自动生成于 2026-12-04 12:42:54
+// 自动生成于 2026-12-05 00:33:39
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-04",
-  "time": "12:42",
-  "weekday": "周五",
+  "date": "2026-12-05",
+  "time": "00:33",
+  "weekday": "周六",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, DeepSeek, OpenAI, 智能体, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, Claude, DeepSeek, OpenAI, 智能体。",
   "items": [
-    {
-      "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
-      "link": "https://www.qbitai.com/2026/12/515055.html",
-      "description": "全日制博士生可获18万/年助学金",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 04 Dec 2026 10:29:44 +0000"
-    },
-    {
-      "title": "坏了，现在连OpenAI也融不到钱了。。。",
-      "link": "https://www.qbitai.com/2026/12/515022.html",
-      "description": "",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 04 Dec 2026 07:51:25 +0000"
-    },
     {
       "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
       "link": "https://www.qbitai.com/2026/12/515018.html",
@@ -46,6 +30,22 @@ var NEWS_DATA = {
       "source": "量子位",
       "category": "AI",
       "pub_date": "Fri, 04 Dec 2026 03:57:24 +0000"
+    },
+    {
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "link": "https://www.qbitai.com/2026/12/514888.html",
+      "description": "让认知与“感知行动”高效协作",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Fri, 04 Dec 2026 01:39:44 +0000"
+    },
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "link": "https://www.qbitai.com/2026/12/514860.html",
+      "description": "",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Thu, 03 Dec 2026 13:41:53 +0000"
     },
     {
       "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
@@ -88,6 +88,14 @@ var NEWS_DATA = {
       "pub_date": "Fri, 04 Dec 2026 13:00:00 GMT"
     },
     {
+      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "link": "http://www.geekpark.net/news/374930",
+      "description": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本\n12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。\n\n据报",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Sat, 05 Dec 2026 08:10:10 +0800"
+    },
+    {
       "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
       "link": "http://www.geekpark.net/news/374873",
       "description": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片\n12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持",
@@ -118,14 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Wed, 02 Dec 2026 12:16:32 +0800"
-    },
-    {
-      "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
-      "link": "http://www.geekpark.net/news/374758",
-      "description": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射\n英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。\nKyber Galaxy 搭载英伟达 Rubin GPU 和 36 颗 Vera",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Wed, 02 Dec 2026 08:26:51 +0800"
     }
   ]
 };
