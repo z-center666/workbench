@@ -1,51 +1,83 @@
-// 自动生成于 2026-12-05 00:33:39
+// 自动生成于 2026-12-05 15:08:03
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-05",
-  "time": "00:33",
+  "time": "15:08",
   "weekday": "周六",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, Claude, DeepSeek, OpenAI, 智能体。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, DeepSeek, OpenAI, 大模型, 智能体。",
   "items": [
     {
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "link": "https://www.qbitai.com/2026/12/515018.html",
-      "description": "",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "link": "https://www.qbitai.com/2026/12/515552.html",
+      "description": "循环放进编码器，真的更有用吗？",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Fri, 04 Dec 2026 06:37:47 +0000"
+      "pub_date": "Sat, 05 Dec 2026 09:22:59 +0000"
     },
     {
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-      "link": "https://www.qbitai.com/2026/12/514978.html",
-      "description": "全组共用一个AI同事，超丝滑！",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "link": "https://www.qbitai.com/2026/12/515539.html",
+      "description": "Anthropic公开历代Claude训练底牌",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Fri, 04 Dec 2026 06:30:35 +0000"
+      "pub_date": "Sat, 05 Dec 2026 09:19:34 +0000"
     },
     {
-      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "link": "https://www.qbitai.com/2026/12/514926.html",
-      "description": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "link": "https://www.qbitai.com/2026/12/515519.html",
+      "description": "1999年，Agent就得有记忆了",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Fri, 04 Dec 2026 03:57:24 +0000"
+      "pub_date": "Sat, 05 Dec 2026 09:13:19 +0000"
     },
     {
-      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-      "link": "https://www.qbitai.com/2026/12/514888.html",
-      "description": "让认知与“感知行动”高效协作",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "link": "https://www.qbitai.com/2026/12/515507.html",
+      "description": "两条技术路线，寻找四维空间的反例",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Fri, 04 Dec 2026 01:39:44 +0000"
+      "pub_date": "Sat, 05 Dec 2026 09:05:18 +0000"
     },
     {
-      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-      "link": "https://www.qbitai.com/2026/12/514860.html",
-      "description": "",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "link": "https://www.qbitai.com/2026/12/515393.html",
+      "description": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Thu, 03 Dec 2026 13:41:53 +0000"
+      "pub_date": "Sat, 05 Dec 2026 05:16:43 +0000"
+    },
+    {
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 05 Dec 2026 11:09:13 GMT"
+    },
+    {
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 05 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 05 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 05 Dec 2026 10:00:00 GMT"
     },
     {
       "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
@@ -56,36 +88,36 @@ var NEWS_DATA = {
       "pub_date": "Fri, 04 Dec 2026 18:11:03 GMT"
     },
     {
-      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 04 Dec 2026 17:21:24 GMT"
+      "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+      "link": "http://www.geekpark.net/news/374938",
+      "description": "作者｜Moonshot \n编辑｜ 靖宇\n当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？\n当拍摄、剪辑乃至内容创意的门槛都在下降，专业创作者又该如何建立自己的竞争力？\n过去十几年，消费级影像设备的技术演进，大多围绕着如何让人拍得更好展开。从手机的计算摄影，到运动相机的防抖技术，再到全景相机对取景方式的改变，影像厂商不断降低专业摄影的技术门槛。\n但 AI 的",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Sat, 05 Dec 2026 22:16:46 +0800"
     },
     {
-      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-      "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 04 Dec 2026 16:16:12 GMT"
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "link": "http://www.geekpark.net/news/374937",
+      "description": "作者｜Cynthia\n编辑｜郑玄\n\n围绕 Agent 重构一切。\n20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。\n在当时看来，这两项服务做了一项突破性的尝试：把存储和计算从企业自己的数据中心里抽离出来，变成任何开发者都可以通过 API 调用的基础设施。开发者不再需要先购买服务",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Sat, 05 Dec 2026 16:44:58 +0800"
     },
     {
-      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-      "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 04 Dec 2026 15:17:03 GMT"
+      "title": "用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布",
+      "link": "http://www.geekpark.net/news/374936",
+      "description": "排序按照拼音/英文首字母顺序\n过去几年，科技圈最大的变化，不是某个产品或某项技术，而是大家创新的方式变了。\n到 2026 年，AI 早就不只是一项技术。一个产品最后长成什么样，一家公司怎么分工、协作，甚至怎么拍板，都得先问问 AI。\nAI 进了写字楼，也进了车间、驾驶舱和手术室。它被装进机器人的身体里，也闯进了许多过去从不在科技叙事中心的行业。软件被它改写，硬件被它催着加速。一",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Sat, 05 Dec 2026 16:42:48 +0800"
     },
     {
-      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
-      "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 04 Dec 2026 13:00:00 GMT"
+      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "link": "http://www.geekpark.net/news/374935",
+      "description": "作者｜万户\n\n12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。\n这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Sat, 05 Dec 2026 16:38:28 +0800"
     },
     {
       "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
@@ -94,38 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Sat, 05 Dec 2026 08:10:10 +0800"
-    },
-    {
-      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
-      "link": "http://www.geekpark.net/news/374873",
-      "description": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片\n12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Fri, 04 Dec 2026 08:48:00 +0800"
-    },
-    {
-      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
-      "link": "http://www.geekpark.net/news/374844",
-      "description": "作者｜Cynthia\n编辑｜靖宇\n\n如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。\n过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困惑于相同的问题：工具买了，代码生成速度提上去了，为什么真实的业务交付效率没涨多",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Thu, 03 Dec 2026 14:08:50 +0800"
-    },
-    {
-      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
-      "link": "http://www.geekpark.net/news/374816",
-      "description": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量\n\n12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。\n根据 DeepSeek",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Thu, 03 Dec 2026 08:49:32 +0800"
-    },
-    {
-      "title": "机器人开始求签了，年轻人还想让它干点什么？",
-      "link": "http://www.geekpark.net/news/374784",
-      "description": "具身智能正在从「少数人的玩具」，走向大众应用。作者｜Li Yuan编辑｜郑玄神明会眷顾机械臂吗？在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬上桌面，让机械臂掷下一对月牙形的杯筊。一阴一阳，就算得到神明应允。两人还准备了签筒，想把求签的流程也交给机器人。人用手晃一",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Wed, 02 Dec 2026 12:16:32 +0800"
     }
   ]
 };
