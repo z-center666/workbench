@@ -1,8 +1,8 @@
-// 自动生成于 2026-12-06 05:33:41
+// 自动生成于 2026-12-06 15:07:41
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-06",
-  "time": "05:33",
+  "time": "15:07",
   "weekday": "周日",
   "total": 15,
   "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, Gemini, DeepSeek, OpenAI, 大模型。",
