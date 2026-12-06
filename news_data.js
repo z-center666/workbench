@@ -1,12 +1,20 @@
-// 自动生成于 2026-12-05 23:46:23
+// 自动生成于 2026-12-06 05:33:41
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-05",
-  "time": "23:46",
-  "weekday": "周六",
+  "date": "2026-12-06",
+  "time": "05:33",
+  "weekday": "周日",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, DeepSeek, OpenAI, 大模型, 智能体。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, Gemini, DeepSeek, OpenAI, 大模型。",
   "items": [
+    {
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "link": "https://www.qbitai.com/2026/12/515599.html",
+      "description": "Agent框架也有苦涩的教训",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sun, 06 Dec 2026 04:13:24 +0000"
+    },
     {
       "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
       "link": "https://www.qbitai.com/2026/12/515552.html",
@@ -40,12 +48,28 @@ var NEWS_DATA = {
       "pub_date": "Sat, 05 Dec 2026 09:05:18 +0000"
     },
     {
-      "title": "Claude之父：黄仁勋是个贪婪的人",
-      "link": "https://www.qbitai.com/2026/12/515393.html",
-      "description": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sat, 05 Dec 2026 05:16:43 +0000"
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "link": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 06 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "link": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 06 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "link": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 06 Dec 2026 10:00:00 GMT"
     },
     {
       "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
@@ -64,28 +88,12 @@ var NEWS_DATA = {
       "pub_date": "Sat, 05 Dec 2026 11:00:00 GMT"
     },
     {
-      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
-      "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sat, 05 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
-      "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sat, 05 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 04 Dec 2026 18:11:03 GMT"
+      "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+      "link": "http://www.geekpark.net/news/374941",
+      "description": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学\n12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。\n声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时，分别发现一",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Sun, 06 Dec 2026 08:38:58 +0800"
     },
     {
       "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
@@ -118,14 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Sat, 05 Dec 2026 16:38:28 +0800"
-    },
-    {
-      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
-      "link": "http://www.geekpark.net/news/374930",
-      "description": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本\n12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。\n\n据报",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Sat, 05 Dec 2026 08:10:10 +0800"
     }
   ]
 };
