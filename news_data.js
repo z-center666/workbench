@@ -1,91 +1,107 @@
-// 自动生成于 2026-12-07 05:55:31
+// 自动生成于 2026-12-07 18:21:08
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-07",
-  "time": "05:55",
+  "time": "18:21",
   "weekday": "周一",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, DeepSeek, 智能体, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: 大模型, 智能体, Agent。",
   "items": [
     {
-      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
-      "link": "https://www.qbitai.com/2026/12/515631.html",
-      "description": "千禧年七大难题在ShoaI开启全网直播",
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "link": "https://www.qbitai.com/2026/12/515849.html",
+      "description": "20万用户验证、覆盖29省招录库",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Mon, 07 Dec 2026 03:47:18 +0000"
+      "pub_date": "Mon, 07 Dec 2026 10:21:18 +0000"
     },
     {
-      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
-      "link": "https://www.qbitai.com/2026/12/515608.html",
-      "description": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "link": "https://www.qbitai.com/2026/12/515814.html",
+      "description": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Mon, 07 Dec 2026 03:25:08 +0000"
+      "pub_date": "Mon, 07 Dec 2026 08:03:39 +0000"
     },
     {
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "link": "https://www.qbitai.com/2026/12/515599.html",
-      "description": "Agent框架也有苦涩的教训",
+      "title": "就在周三！MEET2027就要来了！",
+      "link": "https://www.qbitai.com/2026/12/515731.html",
+      "description": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Sun, 06 Dec 2026 04:13:24 +0000"
+      "pub_date": "Mon, 07 Dec 2026 07:26:50 +0000"
     },
     {
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "link": "https://www.qbitai.com/2026/12/515552.html",
-      "description": "循环放进编码器，真的更有用吗？",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "link": "https://www.qbitai.com/2026/12/515753.html",
+      "description": "还有福利可以领取",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Sat, 05 Dec 2026 09:22:59 +0000"
+      "pub_date": "Mon, 07 Dec 2026 07:21:56 +0000"
     },
     {
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "link": "https://www.qbitai.com/2026/12/515539.html",
-      "description": "Anthropic公开历代Claude训练底牌",
+      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+      "link": "https://www.qbitai.com/2026/12/515687.html",
+      "description": "奥特曼：我根本没派活",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Sat, 05 Dec 2026 09:19:34 +0000"
+      "pub_date": "Mon, 07 Dec 2026 06:21:22 +0000"
     },
     {
-      "title": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
-      "link": "https://www.infoq.cn/article/TZV3OCtBHI9eDjk65GY0?utm_source=rss&utm_medium=article",
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "link": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 12:11:32 GMT"
+      "pub_date": "Mon, 07 Dec 2026 19:00:32 GMT"
     },
     {
-      "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
-      "link": "https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article",
+      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+      "link": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 12:00:00 GMT"
+      "pub_date": "Mon, 07 Dec 2026 18:50:17 GMT"
     },
     {
-      "title": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
-      "link": "https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article",
+      "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+      "link": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 11:53:25 GMT"
+      "pub_date": "Mon, 07 Dec 2026 18:32:58 GMT"
     },
     {
-      "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
-      "link": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article",
+      "title": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京",
+      "link": "https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 11:52:08 GMT"
+      "pub_date": "Mon, 07 Dec 2026 16:39:27 GMT"
     },
     {
-      "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
-      "link": "https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article",
+      "title": "Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 11:33:50 GMT"
+      "pub_date": "Mon, 07 Dec 2026 16:25:18 GMT"
+    },
+    {
+      "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+      "link": "http://www.geekpark.net/news/375030",
+      "description": "作者｜Cynthia\n编辑｜郑玄\n\n就在前不久，我们编辑部拿到了 MiniMax 一款内部代号 M78的模型测试名额。\n几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌。\n但对比到一半，大家突然发现，好像有一点点不对。\nM78 是什么？是传说中的光之国，是距离",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Tue, 08 Dec 2026 01:43:52 +0800"
+    },
+    {
+      "title": "国产大模型，出了一口恶气",
+      "link": "http://www.geekpark.net/news/375027",
+      "description": "作者｜宇航猿\n编辑｜靖宇\n\n刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。\n一头是海外巨头收紧了反蒸馏防线。10 月中旬，Anthropic 升级防护，声称把平台上疑似外部提取的推理数据压低了九成以上；到了 11 月 20 日，OpenAI 新版使用政策正式生效，明令禁止用它的模型输出去训练竞品、搭建强化学习环境或提供评分反馈。很快，外媒就传出国内部分团队研发成本抬",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Mon, 07 Dec 2026 22:19:00 +0800"
     },
     {
       "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
@@ -110,22 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Sat, 05 Dec 2026 22:16:46 +0800"
-    },
-    {
-      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
-      "link": "http://www.geekpark.net/news/374937",
-      "description": "作者｜Cynthia\n编辑｜郑玄\n\n围绕 Agent 重构一切。\n20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。\n在当时看来，这两项服务做了一项突破性的尝试：把存储和计算从企业自己的数据中心里抽离出来，变成任何开发者都可以通过 API 调用的基础设施。开发者不再需要先购买服务",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Sat, 05 Dec 2026 16:44:58 +0800"
-    },
-    {
-      "title": "用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布",
-      "link": "http://www.geekpark.net/news/374936",
-      "description": "排序按照拼音/英文首字母顺序\n过去几年，科技圈最大的变化，不是某个产品或某项技术，而是大家创新的方式变了。\n到 2026 年，AI 早就不只是一项技术。一个产品最后长成什么样，一家公司怎么分工、协作，甚至怎么拍板，都得先问问 AI。\nAI 进了写字楼，也进了车间、驾驶舱和手术室。它被装进机器人的身体里，也闯进了许多过去从不在科技叙事中心的行业。软件被它改写，硬件被它催着加速。一",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Sat, 05 Dec 2026 16:42:48 +0800"
     }
   ]
 };
