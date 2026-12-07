@@ -1,12 +1,28 @@
-// 自动生成于 2026-12-06 23:51:35
+// 自动生成于 2026-12-07 05:55:31
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-06",
-  "time": "23:51",
-  "weekday": "周日",
+  "date": "2026-12-07",
+  "time": "05:55",
+  "weekday": "周一",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, Gemini, DeepSeek, OpenAI, 大模型。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: Claude, DeepSeek, 智能体, Agent。",
   "items": [
+    {
+      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+      "link": "https://www.qbitai.com/2026/12/515631.html",
+      "description": "千禧年七大难题在ShoaI开启全网直播",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Mon, 07 Dec 2026 03:47:18 +0000"
+    },
+    {
+      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+      "link": "https://www.qbitai.com/2026/12/515608.html",
+      "description": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Mon, 07 Dec 2026 03:25:08 +0000"
+    },
     {
       "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
       "link": "https://www.qbitai.com/2026/12/515599.html",
@@ -32,60 +48,52 @@ var NEWS_DATA = {
       "pub_date": "Sat, 05 Dec 2026 09:19:34 +0000"
     },
     {
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "link": "https://www.qbitai.com/2026/12/515519.html",
-      "description": "1999年，Agent就得有记忆了",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sat, 05 Dec 2026 09:13:19 +0000"
-    },
-    {
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "link": "https://www.qbitai.com/2026/12/515507.html",
-      "description": "两条技术路线，寻找四维空间的反例",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Sat, 05 Dec 2026 09:05:18 +0000"
-    },
-    {
-      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
-      "link": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "title": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
+      "link": "https://www.infoq.cn/article/TZV3OCtBHI9eDjk65GY0?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sun, 06 Dec 2026 11:00:00 GMT"
+      "pub_date": "Mon, 07 Dec 2026 12:11:32 GMT"
     },
     {
-      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
-      "link": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+      "link": "https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sun, 06 Dec 2026 10:00:00 GMT"
+      "pub_date": "Mon, 07 Dec 2026 12:00:00 GMT"
     },
     {
-      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
-      "link": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+      "title": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+      "link": "https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sun, 06 Dec 2026 10:00:00 GMT"
+      "pub_date": "Mon, 07 Dec 2026 11:53:25 GMT"
     },
     {
-      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-      "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+      "link": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sat, 05 Dec 2026 11:09:13 GMT"
+      "pub_date": "Mon, 07 Dec 2026 11:52:08 GMT"
     },
     {
-      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-      "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+      "link": "https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sat, 05 Dec 2026 11:00:00 GMT"
+      "pub_date": "Mon, 07 Dec 2026 11:33:50 GMT"
+    },
+    {
+      "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
+      "link": "http://www.geekpark.net/news/374949",
+      "description": "美国司法部：目前没有证据表明英伟达或其 CEO 黄仁勋涉嫌犯罪\n12 月 6 日晚，英伟达暗盘日内涨超 7.37%。消息面上，据央视新闻报道，当地时间 12 月 6 日，美国司法部长托德&middot;布兰奇在接受采访时表示，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。\n布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但英伟达一直在配合相关",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Mon, 07 Dec 2026 08:27:55 +0800"
     },
     {
       "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
@@ -118,14 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Sat, 05 Dec 2026 16:42:48 +0800"
-    },
-    {
-      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
-      "link": "http://www.geekpark.net/news/374935",
-      "description": "作者｜万户\n\n12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。\n这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Sat, 05 Dec 2026 16:38:28 +0800"
     }
   ]
 };
