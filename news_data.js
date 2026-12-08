@@ -1,12 +1,20 @@
-// 自动生成于 2026-12-08 09:37:17
+// 自动生成于 2026-12-08 22:59:51
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-08",
-  "time": "09:37",
+  "time": "22:59",
   "weekday": "周二",
-  "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, OpenAI, 大模型, 智能体, Agent。",
+  "total": 14,
+  "briefing": "今日共抓取 14 条 AI 相关新闻，来源: InfoQ(5条), 极客公园(5条), 量子位(4条)。 热点关键词: GPT, OpenAI, 大模型, 智能体, Agent。",
   "items": [
+    {
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "link": "https://www.qbitai.com/2026/12/516032.html",
+      "description": "站到人与AI第一次交换意图的入口",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 08 Dec 2026 15:31:18 +0000"
+    },
     {
       "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
       "link": "https://www.qbitai.com/2026/12/515954.html",
@@ -32,20 +40,28 @@ var NEWS_DATA = {
       "pub_date": "Tue, 08 Dec 2026 02:50:12 +0000"
     },
     {
-      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-      "link": "https://www.qbitai.com/2026/12/515891.html",
-      "description": "做出“影像云平台+大模型”长期运营新模式",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 08 Dec 2026 01:01:02 +0000"
+      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+      "link": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Tue, 08 Dec 2026 18:45:27 GMT"
     },
     {
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "link": "https://www.qbitai.com/2026/12/515849.html",
-      "description": "20万用户验证、覆盖29省招录库",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 07 Dec 2026 10:21:18 +0000"
+      "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+      "link": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Tue, 08 Dec 2026 18:33:56 GMT"
+    },
+    {
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "link": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Tue, 08 Dec 2026 18:24:43 GMT"
     },
     {
       "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
@@ -62,30 +78,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Tue, 08 Dec 2026 16:19:46 GMT"
-    },
-    {
-      "title": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
-      "link": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Tue, 08 Dec 2026 16:02:43 GMT"
-    },
-    {
-      "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
-      "link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Tue, 08 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
-      "link": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Tue, 08 Dec 2026 14:52:41 GMT"
     },
     {
       "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
