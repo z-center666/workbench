@@ -1,12 +1,44 @@
-// 自动生成于 2026-12-07 18:21:08
+// 自动生成于 2026-12-08 09:37:17
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-07",
-  "time": "18:21",
-  "weekday": "周一",
+  "date": "2026-12-08",
+  "time": "09:37",
+  "weekday": "周二",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: 大模型, 智能体, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, OpenAI, 大模型, 智能体, Agent。",
   "items": [
+    {
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "link": "https://www.qbitai.com/2026/12/515954.html",
+      "description": "87美元搓出复杂3D大作",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 08 Dec 2026 05:59:40 +0000"
+    },
+    {
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "link": "https://www.qbitai.com/2026/12/515936.html",
+      "description": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 08 Dec 2026 02:58:28 +0000"
+    },
+    {
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "link": "https://www.qbitai.com/2026/12/515914.html",
+      "description": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 08 Dec 2026 02:50:12 +0000"
+    },
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "link": "https://www.qbitai.com/2026/12/515891.html",
+      "description": "做出“影像云平台+大模型”长期运营新模式",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 08 Dec 2026 01:01:02 +0000"
+    },
     {
       "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
       "link": "https://www.qbitai.com/2026/12/515849.html",
@@ -16,76 +48,52 @@ var NEWS_DATA = {
       "pub_date": "Mon, 07 Dec 2026 10:21:18 +0000"
     },
     {
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "link": "https://www.qbitai.com/2026/12/515814.html",
-      "description": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 07 Dec 2026 08:03:39 +0000"
-    },
-    {
-      "title": "就在周三！MEET2027就要来了！",
-      "link": "https://www.qbitai.com/2026/12/515731.html",
-      "description": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 07 Dec 2026 07:26:50 +0000"
-    },
-    {
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "link": "https://www.qbitai.com/2026/12/515753.html",
-      "description": "还有福利可以领取",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 07 Dec 2026 07:21:56 +0000"
-    },
-    {
-      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-      "link": "https://www.qbitai.com/2026/12/515687.html",
-      "description": "奥特曼：我根本没派活",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 07 Dec 2026 06:21:22 +0000"
-    },
-    {
-      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
-      "link": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
+      "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "link": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 19:00:32 GMT"
+      "pub_date": "Tue, 08 Dec 2026 16:44:41 GMT"
     },
     {
-      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
-      "link": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
+      "title": "基于AgentCore构建自学习、可进化的文旅行业近似信息抽取Agents",
+      "link": "https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 18:50:17 GMT"
+      "pub_date": "Tue, 08 Dec 2026 16:19:46 GMT"
     },
     {
-      "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
-      "link": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
+      "title": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "link": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 18:32:58 GMT"
+      "pub_date": "Tue, 08 Dec 2026 16:02:43 GMT"
     },
     {
-      "title": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京",
-      "link": "https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article",
+      "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+      "link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 16:39:27 GMT"
+      "pub_date": "Tue, 08 Dec 2026 15:00:00 GMT"
     },
     {
-      "title": "Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京",
-      "link": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
+      "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
+      "link": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 07 Dec 2026 16:25:18 GMT"
+      "pub_date": "Tue, 08 Dec 2026 14:52:41 GMT"
+    },
+    {
+      "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+      "link": "http://www.geekpark.net/news/375031",
+      "description": "特斯拉与 SpaceX 终止合并评估，盘前跌超 10%\nSpaceX 在提交给美国证券交易委员会的文件中披露，董事会特别委员会此前曾评估与特斯拉合并的可能性，但双方未能就交易价格及其他条款达成一致，决定终止合并方案评估，并解散特别委员会。SpaceX 表示，未来将继续执行独立运营的战略与使命。\n此前，马斯克于 10 月 20 日确认双方董事会已成立独立特别委员会，探讨潜在合并事",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Tue, 08 Dec 2026 08:41:13 +0800"
     },
     {
       "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
@@ -118,14 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Sun, 06 Dec 2026 08:38:58 +0800"
-    },
-    {
-      "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
-      "link": "http://www.geekpark.net/news/374938",
-      "description": "作者｜Moonshot \n编辑｜ 靖宇\n当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？\n当拍摄、剪辑乃至内容创意的门槛都在下降，专业创作者又该如何建立自己的竞争力？\n过去十几年，消费级影像设备的技术演进，大多围绕着如何让人拍得更好展开。从手机的计算摄影，到运动相机的防抖技术，再到全景相机对取景方式的改变，影像厂商不断降低专业摄影的技术门槛。\n但 AI 的",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Sat, 05 Dec 2026 22:16:46 +0800"
     }
   ]
 };
