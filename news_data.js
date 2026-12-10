@@ -1,91 +1,123 @@
-// 自动生成于 2026-12-10 02:17:28
+// 自动生成于 2026-12-10 21:54:02
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-10",
-  "time": "02:17",
+  "time": "21:54",
   "weekday": "周四",
   "total": 15,
-  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, OpenAI, 大模型, 智能体, Agent。",
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, Claude, Agent。",
   "items": [
     {
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "link": "https://www.qbitai.com/2026/12/516225.html",
-      "description": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "link": "https://www.qbitai.com/2026/12/516410.html",
+      "description": "激辩Agent时代",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 09 Dec 2026 15:49:30 +0000"
+      "pub_date": "Thu, 10 Dec 2026 10:39:10 +0000"
     },
     {
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "link": "https://www.qbitai.com/2026/12/516214.html",
-      "description": "白菜价满血MiniMax H3",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "link": "https://www.qbitai.com/2026/12/516393.html",
+      "description": "触觉训练数据暴涨近10倍",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 09 Dec 2026 15:22:15 +0000"
+      "pub_date": "Thu, 10 Dec 2026 08:54:39 +0000"
     },
     {
-      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516191.html",
-      "description": "技术闭环始终取决于核心业务场景。",
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "link": "https://www.qbitai.com/2026/12/516326.html",
+      "description": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 09 Dec 2026 10:24:25 +0000"
+      "pub_date": "Thu, 10 Dec 2026 07:10:13 +0000"
     },
     {
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "link": "https://www.qbitai.com/2026/12/516148.html",
-      "description": "全球大模型代码能力强弱分化明显",
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "link": "https://www.qbitai.com/2026/12/516318.html",
+      "description": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 09 Dec 2026 09:03:07 +0000"
+      "pub_date": "Thu, 10 Dec 2026 06:13:21 +0000"
     },
     {
-      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-      "link": "https://www.qbitai.com/2026/12/516144.html",
-      "description": "代码能力专项TOP10 国模仅剩MiniMax M4",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "link": "https://www.qbitai.com/2026/12/516244.html",
+      "description": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 09 Dec 2026 08:49:09 +0000"
+      "pub_date": "Thu, 10 Dec 2026 03:56:41 +0000"
     },
     {
-      "title": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
-      "link": "https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9?utm_source=rss&utm_medium=article",
+      "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+      "link": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 10 Dec 2026 10:00:00 GMT"
+      "pub_date": "Thu, 10 Dec 2026 21:39:39 GMT"
     },
     {
-      "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
-      "link": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY?utm_source=rss&utm_medium=article",
+      "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "link": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 10 Dec 2026 10:00:00 GMT"
+      "pub_date": "Thu, 10 Dec 2026 18:41:51 GMT"
     },
     {
-      "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
-      "link": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
+      "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 10 Dec 2026 08:00:00 GMT"
+      "pub_date": "Thu, 10 Dec 2026 15:00:00 GMT"
     },
     {
-      "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席",
-      "link": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&utm_medium=article",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "link": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 09 Dec 2026 22:53:58 GMT"
+      "pub_date": "Thu, 10 Dec 2026 14:57:25 GMT"
     },
     {
-      "title": "AI越来越强，那我还需要跟人学吗?｜极客邦开放日",
-      "link": "https://www.infoq.cn/video/JJBsjGzOD2UJawUwCYer?utm_source=rss&utm_medium=article",
+      "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "link": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 09 Dec 2026 16:49:58 GMT"
+      "pub_date": "Thu, 10 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
+      "link": "http://www.geekpark.net/news/375235",
+      "description": "作者｜Moonshot\n编辑｜郑玄\n\n在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御三家」。\n到了 2026 年底，国产视频模型也出现了类似的竞争故事。今年风光了一整年的 Seedance，迎来了两个强劲的挑战者：Sand.ai 的 MAGI-2，以及阿里于 12 月 8 日发布的 HappyWan。\n近期，三款模型一度占",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Thu, 10 Dec 2026 21:03:03 +0800"
+    },
+    {
+      "title": "70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」",
+      "link": "http://www.geekpark.net/news/375233",
+      "description": "作者｜Wildcard\n编辑｜靖宇\n\n为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。\n输入一长串自然语言，让它去找「独立工程师分析传统关键词搜索，为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后，屏幕跳出 5 条 JSON 格式的结果。里面没有一条 SEO 营销聚合页，直接捞出了 2026 年的几篇 arXiv 最新检索",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Thu, 10 Dec 2026 20:18:31 +0800"
+    },
+    {
+      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
+      "link": "http://www.geekpark.net/news/375231",
+      "description": "今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和 AI Agent",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Thu, 10 Dec 2026 19:24:24 +0800"
+    },
+    {
+      "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+      "link": "http://www.geekpark.net/news/375204",
+      "description": "作者｜Moonshot\n编辑｜郑玄\n现在，生成一段 15 秒的 AI 视频，最低只要 1 元多。\n12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Thu, 10 Dec 2026 15:23:19 +0800"
     },
     {
       "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
@@ -94,38 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Wed, 09 Dec 2026 21:25:51 +0800"
-    },
-    {
-      "title": "字节告别「APP 工厂」",
-      "link": "http://www.geekpark.net/news/375150",
-      "description": "&nbsp;\n头图来源：视觉中国\n&nbsp;\n过去十几年，中国互联网公司的组织架构基本都是围绕产品搭建的：一个产品配一个团队，做大了升格为事业群，再往下孵化新的产品线。\n这套逻辑属于移动互联网时代，那时用户规模和流量入口决定胜负，谁离产品和市场更近，谁就握有决策权。\n大模型出现之后，这套逻辑开始失效。\n决定一家公司上限的，不再是能做出多少个爆款产品，而是底层的计算与研发规模&m",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Wed, 09 Dec 2026 21:05:15 +0800"
-    },
-    {
-      "title": "不是「用 AI 改造一切」，而是「为 AI 改造一切」",
-      "link": "http://www.geekpark.net/news/375115",
-      "description": "​上周末极客公园举办了今年的创新大会，我分享了一些来自社区的、从创业者身上得到的观察与思考。也在这里把它分享出来，和大家一起讨论。\n\n过去这四年，相信大家都有一个共同的感受：技术发展的速度实在太快了，我们仿佛走过了一段人类历史上斜率前所未有的上升曲线。与此同时，技术的扩散也快得惊人。短短四年时间，全球已经有 20 亿人在使用 AI，这超过了过去每一次技术变革的扩散速度。\n但另一方",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Wed, 09 Dec 2026 14:02:00 +0800"
-    },
-    {
-      "title": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
-      "link": "http://www.geekpark.net/news/375098",
-      "description": "作者｜Moonshot\n编辑｜靖宇\n过去一年，AI 视频行业最明显的变化，是从生成一个足够惊艳的镜头，走向交付一部完整的作品。\n在早期的 AI 视频创作中，创作者往往需要围绕模型的能力来设计内容：什么样的镜头容易生成，什么样的动作容易出错，如何通过剪辑掩盖人物和场景的不一致。\n但随着视频模型在多模态参考、长叙事和生成可控性上的进步，创作者开始尝试让模型适应自己的创作意图。短剧、品",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Wed, 09 Dec 2026 10:36:51 +0800"
-    },
-    {
-      "title": "姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
-      "link": "http://www.geekpark.net/news/375094",
-      "description": "作者｜Moonshot \n编辑｜靖宇\n过去两年，AI Agent 的发展很大程度上围绕着生产力展开。从编程、数据分析到内容创作，AI 正在进入原本由人类完成的工作流程。\n无论是衡量产品价值，还是计算商业回报，这类 Agent 都有一套相对清晰的逻辑：它能够替代多少劳动力，节省多少时间，又能带来多少效率提升。\n但当 Agent 从工作场景走向个人生活，这套逻辑就不太适用了。\n202",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Wed, 09 Dec 2026 10:26:51 +0800"
     }
   ]
 };
