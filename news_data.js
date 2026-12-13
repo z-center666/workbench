@@ -1,12 +1,36 @@
-// 自动生成于 2026-12-12 09:06:47
+// 自动生成于 2026-12-13 03:50:00
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-12",
-  "time": "09:06",
-  "weekday": "周六",
+  "date": "2026-12-13",
+  "time": "03:50",
+  "weekday": "周日",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Claude, OpenAI, 智能体, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: 大模型, 智能体, Agent。",
   "items": [
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516713.html",
+      "description": "机器人必须及时应对变化",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sat, 12 Dec 2026 04:21:43 +0000"
+    },
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "link": "https://www.qbitai.com/2026/12/516705.html",
+      "description": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sat, 12 Dec 2026 02:52:20 +0000"
+    },
+    {
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "link": "https://www.qbitai.com/2026/12/516677.html",
+      "description": "把自家生态整闭环了…",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sat, 12 Dec 2026 02:40:24 +0000"
+    },
     {
       "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
       "link": "https://www.qbitai.com/2026/12/516571.html",
@@ -24,28 +48,28 @@ var NEWS_DATA = {
       "pub_date": "Fri, 11 Dec 2026 08:36:54 +0000"
     },
     {
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "link": "https://www.qbitai.com/2026/12/516549.html",
-      "description": "攻坚整机推理、端云协同与内生安全三道关",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 11 Dec 2026 08:31:46 +0000"
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "link": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 13 Dec 2026 11:00:00 GMT"
     },
     {
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "link": "https://www.qbitai.com/2026/12/516523.html",
-      "description": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 11 Dec 2026 05:29:48 +0000"
+      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 13 Dec 2026 10:00:00 GMT"
     },
     {
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "link": "https://www.qbitai.com/2026/12/516515.html",
-      "description": "接入1.5万插件",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 11 Dec 2026 02:50:22 +0000"
+      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "link": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 13 Dec 2026 10:00:00 GMT"
     },
     {
       "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
@@ -62,30 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Sat, 12 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
-      "link": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sat, 12 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-      "link": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sat, 12 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-      "link": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 11 Dec 2026 15:48:39 GMT"
     }
   ]
 };
