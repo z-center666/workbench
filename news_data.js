@@ -1,51 +1,51 @@
-// 自动生成于 2026-12-16 08:20:10
+// 自动生成于 2026-12-16 20:43:29
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-16",
-  "time": "08:20",
+  "time": "20:43",
   "weekday": "周三",
   "total": 10,
   "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, OpenAI, 智能体, Agent。",
   "items": [
     {
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "link": "https://www.qbitai.com/2026/12/517454.html",
-      "description": "商汤SenseNova 6.9 Flash",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "link": "https://www.qbitai.com/2026/12/517538.html",
+      "description": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 15 Dec 2026 13:06:02 +0000"
+      "pub_date": "Wed, 16 Dec 2026 09:43:28 +0000"
     },
     {
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "link": "https://www.qbitai.com/2026/12/517395.html",
-      "description": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "link": "https://www.qbitai.com/2026/12/517531.html",
+      "description": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 15 Dec 2026 11:05:05 +0000"
+      "pub_date": "Wed, 16 Dec 2026 07:33:27 +0000"
     },
     {
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "link": "https://www.qbitai.com/2026/12/517336.html",
-      "description": "真机闭环决策迈入亚秒级",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "link": "https://www.qbitai.com/2026/12/517527.html",
+      "description": "多场景交互AI硬件解决方案发布",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 15 Dec 2026 08:30:13 +0000"
+      "pub_date": "Wed, 16 Dec 2026 07:17:20 +0000"
     },
     {
-      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-      "link": "https://www.qbitai.com/2026/12/517305.html",
-      "description": "给出AI走出手机的新方向",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "link": "https://www.qbitai.com/2026/12/517519.html",
+      "description": "怎么开的？没准你也能自己搓一个",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 15 Dec 2026 05:58:57 +0000"
+      "pub_date": "Wed, 16 Dec 2026 01:45:06 +0000"
     },
     {
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "link": "https://www.qbitai.com/2026/12/517293.html",
-      "description": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "description": "“每瓦吞吐量就是收入。”",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 15 Dec 2026 04:17:01 +0000"
+      "pub_date": "Wed, 16 Dec 2026 01:18:27 +0000"
     },
     {
       "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
