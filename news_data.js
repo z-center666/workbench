@@ -1,51 +1,75 @@
-// 自动生成于 2026-12-17 12:16:37
+// 自动生成于 2026-12-17 21:44:45
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-17",
-  "time": "12:16",
+  "time": "21:44",
   "weekday": "周四",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, OpenAI, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, Agent, 多模态。",
   "items": [
     {
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "link": "https://www.qbitai.com/2026/12/517538.html",
-      "description": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "link": "https://www.qbitai.com/2026/12/517829.html",
+      "description": "跨本体跨任务零样本泛化",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 16 Dec 2026 09:43:28 +0000"
+      "pub_date": "Thu, 17 Dec 2026 11:50:19 +0000"
     },
     {
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "link": "https://www.qbitai.com/2026/12/517531.html",
-      "description": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "link": "https://www.qbitai.com/2026/12/517821.html",
+      "description": "24小时AI自主科研系统，完全开源",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 16 Dec 2026 07:33:27 +0000"
+      "pub_date": "Thu, 17 Dec 2026 11:48:44 +0000"
     },
     {
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "link": "https://www.qbitai.com/2026/12/517527.html",
-      "description": "多场景交互AI硬件解决方案发布",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "link": "https://www.qbitai.com/2026/12/517805.html",
+      "description": "国产算力生态迎来新变量",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 16 Dec 2026 07:17:20 +0000"
+      "pub_date": "Thu, 17 Dec 2026 10:54:26 +0000"
     },
     {
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-      "link": "https://www.qbitai.com/2026/12/517519.html",
-      "description": "怎么开的？没准你也能自己搓一个",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "link": "https://www.qbitai.com/2026/12/517786.html",
+      "description": "威云创达以空间智能与异构算力底座支撑物理AI落地",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 16 Dec 2026 01:45:06 +0000"
+      "pub_date": "Thu, 17 Dec 2026 10:00:11 +0000"
     },
     {
-      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-      "link": "https://www.qbitai.com/2026/12/517511.html",
-      "description": "“每瓦吞吐量就是收入。”",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "link": "https://www.qbitai.com/2026/12/517780.html",
+      "description": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 16 Dec 2026 01:18:27 +0000"
+      "pub_date": "Thu, 17 Dec 2026 09:49:46 +0000"
+    },
+    {
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Thu, 17 Dec 2026 23:39:47 GMT"
+    },
+    {
+      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+      "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Thu, 17 Dec 2026 20:23:18 GMT"
+    },
+    {
+      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "link": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Thu, 17 Dec 2026 20:16:22 GMT"
     },
     {
       "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
@@ -62,30 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Thu, 17 Dec 2026 17:08:28 GMT"
-    },
-    {
-      "title": "从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势",
-      "link": "https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 16:15:09 GMT"
-    },
-    {
-      "title": "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用",
-      "link": "https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
-      "link": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 13:00:00 GMT"
     }
   ]
 };
