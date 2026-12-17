@@ -1,11 +1,11 @@
-// 自动生成于 2026-12-16 20:43:29
+// 自动生成于 2026-12-17 04:28:23
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-16",
-  "time": "20:43",
-  "weekday": "周三",
+  "date": "2026-12-17",
+  "time": "04:28",
+  "weekday": "周四",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, OpenAI, 智能体, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, OpenAI, 大模型, 智能体, Agent。",
   "items": [
     {
       "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
@@ -48,44 +48,44 @@ var NEWS_DATA = {
       "pub_date": "Wed, 16 Dec 2026 01:18:27 +0000"
     },
     {
-      "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
-      "link": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "link": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 16 Dec 2026 14:17:37 GMT"
+      "pub_date": "Thu, 17 Dec 2026 12:00:00 GMT"
     },
     {
-      "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
-      "link": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+      "title": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "link": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 16 Dec 2026 14:00:00 GMT"
+      "pub_date": "Thu, 17 Dec 2026 11:56:28 GMT"
     },
     {
-      "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
-      "link": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
+      "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "link": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 16 Dec 2026 14:00:00 GMT"
+      "pub_date": "Thu, 17 Dec 2026 10:36:04 GMT"
     },
     {
-      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
-      "link": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
+      "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "link": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 16 Dec 2026 13:00:00 GMT"
+      "pub_date": "Thu, 17 Dec 2026 10:26:06 GMT"
     },
     {
-      "title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
-      "link": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO?utm_source=rss&utm_medium=article",
+      "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+      "link": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 16 Dec 2026 11:30:00 GMT"
+      "pub_date": "Thu, 17 Dec 2026 10:10:02 GMT"
     }
   ]
 };
