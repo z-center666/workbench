@@ -1,11 +1,11 @@
-// 自动生成于 2026-12-17 04:28:23
+// 自动生成于 2026-12-17 12:16:37
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-17",
-  "time": "04:28",
+  "time": "12:16",
   "weekday": "周四",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, OpenAI, 大模型, 智能体, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, OpenAI, Agent。",
   "items": [
     {
       "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
@@ -48,44 +48,44 @@ var NEWS_DATA = {
       "pub_date": "Wed, 16 Dec 2026 01:18:27 +0000"
     },
     {
-      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
-      "link": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+      "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
+      "link": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 12:00:00 GMT"
+      "pub_date": "Thu, 17 Dec 2026 17:23:17 GMT"
     },
     {
-      "title": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
-      "link": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article",
+      "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
+      "link": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 11:56:28 GMT"
+      "pub_date": "Thu, 17 Dec 2026 17:08:28 GMT"
     },
     {
-      "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
-      "link": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
+      "title": "从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势",
+      "link": "https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 10:36:04 GMT"
+      "pub_date": "Thu, 17 Dec 2026 16:15:09 GMT"
     },
     {
-      "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
-      "link": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
+      "title": "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用",
+      "link": "https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 10:26:06 GMT"
+      "pub_date": "Thu, 17 Dec 2026 14:00:00 GMT"
     },
     {
-      "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
-      "link": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "link": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 10:10:02 GMT"
+      "pub_date": "Thu, 17 Dec 2026 13:00:00 GMT"
     }
   ]
 };
