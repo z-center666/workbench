@@ -1,11 +1,11 @@
-// 自动生成于 2026-12-18 03:45:24
+// 自动生成于 2026-12-18 11:55:11
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-18",
-  "time": "03:45",
+  "time": "11:55",
   "weekday": "周五",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, Agent, 多模态。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, 多模态。",
   "items": [
     {
       "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
@@ -48,6 +48,22 @@ var NEWS_DATA = {
       "pub_date": "Thu, 17 Dec 2026 09:49:46 +0000"
     },
     {
+      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
+      "link": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Fri, 18 Dec 2026 14:31:16 GMT"
+    },
+    {
+      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "link": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Fri, 18 Dec 2026 12:00:00 GMT"
+    },
+    {
       "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
       "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
@@ -70,22 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Thu, 17 Dec 2026 20:16:22 GMT"
-    },
-    {
-      "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-      "link": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 17:23:17 GMT"
-    },
-    {
-      "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-      "link": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 17:08:28 GMT"
     }
   ]
 };
