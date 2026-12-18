@@ -1,9 +1,9 @@
-// 自动生成于 2026-12-17 21:44:45
+// 自动生成于 2026-12-18 03:45:24
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-17",
-  "time": "21:44",
-  "weekday": "周四",
+  "date": "2026-12-18",
+  "time": "03:45",
+  "weekday": "周五",
   "total": 10,
   "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, Agent, 多模态。",
   "items": [
