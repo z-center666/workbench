@@ -1,12 +1,28 @@
-// 自动生成于 2026-12-18 17:18:49
+// 自动生成于 2026-12-18 21:31:36
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-18",
-  "time": "17:18",
+  "time": "21:31",
   "weekday": "周五",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, 多模态。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, Agent, 多模态。",
   "items": [
+    {
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "link": "https://www.qbitai.com/2026/12/517972.html",
+      "description": "大Bench理论是对的",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Fri, 18 Dec 2026 13:33:17 +0000"
+    },
+    {
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "link": "https://www.qbitai.com/2026/12/517876.html",
+      "description": "Livo要做仿生大脑。",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Fri, 18 Dec 2026 09:38:27 +0000"
+    },
     {
       "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
       "link": "https://www.qbitai.com/2026/12/517829.html",
@@ -30,22 +46,6 @@ var NEWS_DATA = {
       "source": "量子位",
       "category": "AI",
       "pub_date": "Thu, 17 Dec 2026 10:54:26 +0000"
-    },
-    {
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "link": "https://www.qbitai.com/2026/12/517786.html",
-      "description": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Thu, 17 Dec 2026 10:00:11 +0000"
-    },
-    {
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "link": "https://www.qbitai.com/2026/12/517780.html",
-      "description": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Thu, 17 Dec 2026 09:49:46 +0000"
     },
     {
       "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
