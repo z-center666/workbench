@@ -1,11 +1,11 @@
-// 自动生成于 2026-12-19 03:41:07
+// 自动生成于 2026-12-19 11:25:15
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-19",
-  "time": "03:41",
+  "time": "11:25",
   "weekday": "周六",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: DeepSeek, 大模型, Agent。",
   "items": [
     {
       "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -48,6 +48,22 @@ var NEWS_DATA = {
       "pub_date": "Thu, 17 Dec 2026 10:54:26 +0000"
     },
     {
+      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "link": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 19 Dec 2026 15:54:45 GMT"
+    },
+    {
+      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+      "link": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 19 Dec 2026 15:25:50 GMT"
+    },
+    {
       "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
       "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
@@ -70,22 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Fri, 18 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 23:39:47 GMT"
-    },
-    {
-      "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "link": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 20:23:18 GMT"
     }
   ]
 };
