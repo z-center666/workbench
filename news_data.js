@@ -1,51 +1,51 @@
-// 自动生成于 2026-12-19 16:27:17
+// 自动生成于 2026-12-19 20:50:04
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-19",
-  "time": "16:27",
+  "time": "20:50",
   "weekday": "周六",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: DeepSeek, 大模型, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Gemini, Agent。",
   "items": [
     {
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "link": "https://www.qbitai.com/2026/12/517972.html",
-      "description": "大Bench理论是对的",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "description": "没拍到的东西，也能被AI猜出来了！",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Fri, 18 Dec 2026 13:33:17 +0000"
+      "pub_date": "Sat, 19 Dec 2026 15:56:44 +0000"
     },
     {
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "link": "https://www.qbitai.com/2026/12/517876.html",
-      "description": "Livo要做仿生大脑。",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "link": "https://www.qbitai.com/2026/12/517999.html",
+      "description": "",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Fri, 18 Dec 2026 09:38:27 +0000"
+      "pub_date": "Sat, 19 Dec 2026 07:39:59 +0000"
     },
     {
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "link": "https://www.qbitai.com/2026/12/517829.html",
-      "description": "跨本体跨任务零样本泛化",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/517993.html",
+      "description": "从预测结构到设计功能，生命科学迎来关键跃迁",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Thu, 17 Dec 2026 11:50:19 +0000"
+      "pub_date": "Sat, 19 Dec 2026 00:48:24 +0000"
     },
     {
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "link": "https://www.qbitai.com/2026/12/517821.html",
-      "description": "24小时AI自主科研系统，完全开源",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "link": "https://www.qbitai.com/2026/12/517995.html",
+      "description": "未来数学论文的价值更多体现在叙事上",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Thu, 17 Dec 2026 11:48:44 +0000"
+      "pub_date": "Sat, 19 Dec 2026 00:44:48 +0000"
     },
     {
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "link": "https://www.qbitai.com/2026/12/517805.html",
-      "description": "国产算力生态迎来新变量",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "link": "https://www.qbitai.com/2026/12/517989.html",
+      "description": "编程成本暴降30%",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Thu, 17 Dec 2026 10:54:26 +0000"
+      "pub_date": "Sat, 19 Dec 2026 00:38:55 +0000"
     },
     {
       "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
