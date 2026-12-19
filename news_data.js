@@ -1,11 +1,11 @@
-// 自动生成于 2026-12-18 21:31:36
+// 自动生成于 2026-12-19 03:41:07
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-18",
-  "time": "21:31",
-  "weekday": "周五",
+  "date": "2026-12-19",
+  "time": "03:41",
+  "weekday": "周六",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, Agent, 多模态。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, 大模型, Agent。",
   "items": [
     {
       "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -48,6 +48,14 @@ var NEWS_DATA = {
       "pub_date": "Thu, 17 Dec 2026 10:54:26 +0000"
     },
     {
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 19 Dec 2026 11:00:00 GMT"
+    },
+    {
       "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
       "link": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
@@ -78,14 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Thu, 17 Dec 2026 20:23:18 GMT"
-    },
-    {
-      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-      "link": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 17 Dec 2026 20:16:22 GMT"
     }
   ]
 };
