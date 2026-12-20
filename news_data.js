@@ -1,11 +1,11 @@
-// 自动生成于 2026-12-19 20:50:04
+// 自动生成于 2026-12-20 03:26:39
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-19",
-  "time": "20:50",
-  "weekday": "周六",
+  "date": "2026-12-20",
+  "time": "03:26",
+  "weekday": "周日",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Gemini, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Claude, Gemini, Agent。",
   "items": [
     {
       "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
@@ -48,6 +48,14 @@ var NEWS_DATA = {
       "pub_date": "Sat, 19 Dec 2026 00:38:55 +0000"
     },
     {
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "link": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 20 Dec 2026 10:00:00 GMT"
+    },
+    {
       "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
       "link": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
@@ -78,14 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Fri, 18 Dec 2026 14:31:16 GMT"
-    },
-    {
-      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-      "link": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 18 Dec 2026 12:00:00 GMT"
     }
   ]
 };
