@@ -1,8 +1,8 @@
-// 自动生成于 2026-12-21 03:46:24
+// 自动生成于 2026-12-21 14:04:36
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-21",
-  "time": "03:46",
+  "time": "14:04",
   "weekday": "周一",
   "total": 10,
   "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Claude, OpenAI, 大模型, Agent。",
@@ -48,44 +48,44 @@ var NEWS_DATA = {
       "pub_date": "Sun, 20 Dec 2026 09:19:59 +0000"
     },
     {
-      "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
-      "link": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&utm_medium=article",
+      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+      "link": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 21 Dec 2026 09:55:40 GMT"
+      "pub_date": "Mon, 21 Dec 2026 17:42:01 GMT"
     },
     {
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "link": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+      "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
+      "link": "https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sun, 20 Dec 2026 15:33:42 GMT"
+      "pub_date": "Mon, 21 Dec 2026 17:31:06 GMT"
     },
     {
-      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
-      "link": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+      "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+      "link": "https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sun, 20 Dec 2026 10:00:00 GMT"
+      "pub_date": "Mon, 21 Dec 2026 17:19:03 GMT"
     },
     {
-      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "link": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+      "title": "当 Agent 成为研发主体，淘宝如何重构企业级生产体系？",
+      "link": "https://www.infoq.cn/article/Ayev066zCxWVVyIE3NI7?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sat, 19 Dec 2026 15:54:45 GMT"
+      "pub_date": "Mon, 21 Dec 2026 17:06:53 GMT"
     },
     {
-      "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
-      "link": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
+      "title": "Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态",
+      "link": "https://www.infoq.cn/article/cXyFbd5xZdo8QQX9ex86?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Sat, 19 Dec 2026 15:25:50 GMT"
+      "pub_date": "Mon, 21 Dec 2026 16:47:08 GMT"
     }
   ]
 };
