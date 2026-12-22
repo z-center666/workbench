@@ -1,12 +1,28 @@
-// 自动生成于 2026-12-22 06:16:08
+// 自动生成于 2026-12-22 18:41:07
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-22",
-  "time": "06:16",
+  "time": "18:41",
   "weekday": "周二",
-  "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: 大模型, 智能体, Agent。",
+  "total": 9,
+  "briefing": "今日共抓取 9 条 AI 相关新闻，来源: InfoQ(5条), 量子位(4条)。 热点关键词: GPT, Claude, Agent。",
   "items": [
+    {
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "link": "https://www.qbitai.com/2026/12/518871.html",
+      "description": "允悲！",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 22 Dec 2026 14:06:26 +0000"
+    },
+    {
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "link": "https://www.qbitai.com/2026/12/518786.html",
+      "description": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 22 Dec 2026 06:31:15 +0000"
+    },
     {
       "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
       "link": "https://www.qbitai.com/2026/12/518752.html",
@@ -24,68 +40,44 @@ var NEWS_DATA = {
       "pub_date": "Tue, 22 Dec 2026 05:02:17 +0000"
     },
     {
-      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-      "link": "https://www.qbitai.com/2026/12/518701.html",
-      "description": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 22 Dec 2026 03:36:11 +0000"
-    },
-    {
-      "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
-      "link": "https://www.qbitai.com/2026/12/518693.html",
-      "description": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 22 Dec 2026 03:30:30 +0000"
-    },
-    {
-      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
-      "link": "https://www.qbitai.com/2026/12/518687.html",
-      "description": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 22 Dec 2026 03:25:17 +0000"
-    },
-    {
-      "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
-      "link": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article",
+      "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+      "link": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 22 Dec 2026 11:00:00 GMT"
+      "pub_date": "Tue, 22 Dec 2026 18:11:08 GMT"
     },
     {
-      "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
-      "link": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article",
+      "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+      "link": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 22 Dec 2026 10:02:36 GMT"
+      "pub_date": "Tue, 22 Dec 2026 17:08:11 GMT"
     },
     {
-      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
-      "link": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
+      "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
+      "link": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 21 Dec 2026 17:42:01 GMT"
+      "pub_date": "Tue, 22 Dec 2026 16:40:06 GMT"
     },
     {
-      "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
-      "link": "https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article",
+      "title": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
+      "link": "https://www.infoq.cn/article/80fqKks9XyAl4kxywAxd?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 21 Dec 2026 17:31:06 GMT"
+      "pub_date": "Tue, 22 Dec 2026 16:24:13 GMT"
     },
     {
-      "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
-      "link": "https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article",
+      "title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
+      "link": "https://www.infoq.cn/article/fLqEWmp30AJbdgWprJ8D?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 21 Dec 2026 17:19:03 GMT"
+      "pub_date": "Tue, 22 Dec 2026 14:58:22 GMT"
     }
   ]
 };
