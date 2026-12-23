@@ -1,83 +1,91 @@
-// 自动生成于 2026-12-23 04:36:43
+// 自动生成于 2026-12-23 13:00:31
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-23",
-  "time": "04:36",
+  "time": "13:00",
   "weekday": "周三",
-  "total": 9,
-  "briefing": "今日共抓取 9 条 AI 相关新闻，来源: InfoQ(5条), 量子位(4条)。 热点关键词: GPT, Claude, 智能体, Agent。",
+  "total": 10,
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, 智能体, Agent。",
   "items": [
     {
-      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-      "link": "https://www.qbitai.com/2026/12/518900.html",
-      "description": "“已经一年没手写代码了”",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "link": "https://www.qbitai.com/2026/12/519067.html",
+      "description": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 23 Dec 2026 00:07:51 +0000"
+      "pub_date": "Wed, 23 Dec 2026 10:32:35 +0000"
     },
     {
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "link": "https://www.qbitai.com/2026/12/518871.html",
-      "description": "允悲！",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "link": "https://www.qbitai.com/2026/12/519046.html",
+      "description": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 22 Dec 2026 14:06:26 +0000"
+      "pub_date": "Wed, 23 Dec 2026 06:35:16 +0000"
     },
     {
-      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-      "link": "https://www.qbitai.com/2026/12/518786.html",
-      "description": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "link": "https://www.qbitai.com/2026/12/519021.html",
+      "description": "李开复2027最新AI认知分享。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 22 Dec 2026 06:31:15 +0000"
+      "pub_date": "Wed, 23 Dec 2026 05:52:33 +0000"
     },
     {
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "link": "https://www.qbitai.com/2026/12/518752.html",
-      "description": "本来只是查个小漏洞，结果一路追到了1996年",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "link": "https://www.qbitai.com/2026/12/518952.html",
+      "description": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 22 Dec 2026 05:18:11 +0000"
+      "pub_date": "Wed, 23 Dec 2026 05:21:23 +0000"
     },
     {
-      "title": "Uber 如何验证智能体技能能否提升效果",
-      "link": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&utm_medium=article",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "link": "https://www.qbitai.com/2026/12/518946.html",
+      "description": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 23 Dec 2026 04:53:46 +0000"
+    },
+    {
+      "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
+      "link": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 23 Dec 2026 11:00:00 GMT"
+      "pub_date": "Wed, 23 Dec 2026 19:00:00 GMT"
     },
     {
-      "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
-      "link": "https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&utm_medium=article",
+      "title": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
+      "link": "https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 23 Dec 2026 10:00:00 GMT"
+      "pub_date": "Wed, 23 Dec 2026 18:00:00 GMT"
     },
     {
-      "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-      "link": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
+      "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
+      "link": "https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 22 Dec 2026 18:11:08 GMT"
+      "pub_date": "Wed, 23 Dec 2026 17:54:26 GMT"
     },
     {
-      "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
-      "link": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
+      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+      "link": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 22 Dec 2026 17:08:11 GMT"
+      "pub_date": "Wed, 23 Dec 2026 16:24:07 GMT"
     },
     {
-      "title": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
-      "link": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article",
+      "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
+      "link": "https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 22 Dec 2026 16:40:06 GMT"
+      "pub_date": "Wed, 23 Dec 2026 16:00:00 GMT"
     }
   ]
 };
