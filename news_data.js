@@ -1,12 +1,20 @@
-// 自动生成于 2026-12-23 13:00:31
+// 自动生成于 2026-12-23 22:31:12
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-23",
-  "time": "13:00",
+  "time": "22:31",
   "weekday": "周三",
   "total": 10,
   "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, 智能体, Agent。",
   "items": [
+    {
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "description": "从数据基座到统一训练，让具身模型更快跑起来",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 23 Dec 2026 14:10:35 +0000"
+    },
     {
       "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
       "link": "https://www.qbitai.com/2026/12/519067.html",
@@ -38,14 +46,6 @@ var NEWS_DATA = {
       "source": "量子位",
       "category": "AI",
       "pub_date": "Wed, 23 Dec 2026 05:21:23 +0000"
-    },
-    {
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-      "link": "https://www.qbitai.com/2026/12/518946.html",
-      "description": "虚拟细胞研发的新药正式进入人体试验阶段。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Wed, 23 Dec 2026 04:53:46 +0000"
     },
     {
       "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
