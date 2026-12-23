@@ -1,12 +1,20 @@
-// 自动生成于 2026-12-22 18:41:07
+// 自动生成于 2026-12-23 04:36:43
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-22",
-  "time": "18:41",
-  "weekday": "周二",
+  "date": "2026-12-23",
+  "time": "04:36",
+  "weekday": "周三",
   "total": 9,
-  "briefing": "今日共抓取 9 条 AI 相关新闻，来源: InfoQ(5条), 量子位(4条)。 热点关键词: GPT, Claude, Agent。",
+  "briefing": "今日共抓取 9 条 AI 相关新闻，来源: InfoQ(5条), 量子位(4条)。 热点关键词: GPT, Claude, 智能体, Agent。",
   "items": [
+    {
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "link": "https://www.qbitai.com/2026/12/518900.html",
+      "description": "“已经一年没手写代码了”",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 23 Dec 2026 00:07:51 +0000"
+    },
     {
       "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
       "link": "https://www.qbitai.com/2026/12/518871.html",
@@ -32,12 +40,20 @@ var NEWS_DATA = {
       "pub_date": "Tue, 22 Dec 2026 05:18:11 +0000"
     },
     {
-      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-      "link": "https://www.qbitai.com/2026/12/518730.html",
-      "description": "奥特曼&#038;达里奥专属小情歌笑拉了",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 22 Dec 2026 05:02:17 +0000"
+      "title": "Uber 如何验证智能体技能能否提升效果",
+      "link": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Wed, 23 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+      "link": "https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Wed, 23 Dec 2026 10:00:00 GMT"
     },
     {
       "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
@@ -62,22 +78,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Tue, 22 Dec 2026 16:40:06 GMT"
-    },
-    {
-      "title": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
-      "link": "https://www.infoq.cn/article/80fqKks9XyAl4kxywAxd?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Tue, 22 Dec 2026 16:24:13 GMT"
-    },
-    {
-      "title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
-      "link": "https://www.infoq.cn/article/fLqEWmp30AJbdgWprJ8D?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Tue, 22 Dec 2026 14:58:22 GMT"
     }
   ]
 };
