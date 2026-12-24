@@ -1,8 +1,8 @@
-// 自动生成于 2026-12-24 13:09:02
+// 自动生成于 2026-12-24 22:27:05
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-24",
-  "time": "13:09",
+  "time": "22:27",
   "weekday": "周四",
   "total": 10,
   "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Claude, Gemini, OpenAI, Agent。",
