@@ -1,12 +1,28 @@
-// 自动生成于 2026-12-24 22:27:05
+// 自动生成于 2026-12-25 04:25:16
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-24",
-  "time": "22:27",
-  "weekday": "周四",
+  "date": "2026-12-25",
+  "time": "04:25",
+  "weekday": "周五",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Claude, Gemini, OpenAI, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Claude, OpenAI, Agent。",
   "items": [
+    {
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "link": "https://www.qbitai.com/2026/12/519396.html",
+      "description": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Fri, 25 Dec 2026 03:44:33 +0000"
+    },
+    {
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "link": "https://www.qbitai.com/2026/12/519354.html",
+      "description": "17个Agent，自己把婚结了、娃养了",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Fri, 25 Dec 2026 01:13:15 +0000"
+    },
     {
       "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
       "link": "https://www.qbitai.com/2026/12/519324.html",
@@ -32,60 +48,44 @@ var NEWS_DATA = {
       "pub_date": "Thu, 24 Dec 2026 07:39:15 +0000"
     },
     {
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "link": "https://www.qbitai.com/2026/12/519232.html",
-      "description": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Thu, 24 Dec 2026 06:59:29 +0000"
-    },
-    {
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "link": "https://www.qbitai.com/2026/12/519214.html",
-      "description": "",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Thu, 24 Dec 2026 06:45:06 +0000"
-    },
-    {
-      "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
-      "link": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
+      "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+      "link": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 24 Dec 2026 19:00:00 GMT"
+      "pub_date": "Fri, 25 Dec 2026 12:00:00 GMT"
     },
     {
-      "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
-      "link": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV?utm_source=rss&utm_medium=article",
+      "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+      "link": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 24 Dec 2026 18:43:09 GMT"
+      "pub_date": "Fri, 25 Dec 2026 12:00:00 GMT"
     },
     {
-      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
-      "link": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+      "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+      "link": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 24 Dec 2026 18:13:11 GMT"
+      "pub_date": "Fri, 25 Dec 2026 11:44:37 GMT"
     },
     {
-      "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
-      "link": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
+      "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+      "link": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 24 Dec 2026 17:00:00 GMT"
+      "pub_date": "Fri, 25 Dec 2026 11:00:00 GMT"
     },
     {
-      "title": "所有 IoT 终端都值得被 AI 重做一遍",
-      "link": "https://www.infoq.cn/article/3EWp6pxHAFjII2tE6jNv?utm_source=rss&utm_medium=article",
+      "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
+      "link": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Thu, 24 Dec 2026 16:04:25 GMT"
+      "pub_date": "Fri, 25 Dec 2026 10:10:44 GMT"
     }
   ]
 };
