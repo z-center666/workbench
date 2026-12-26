@@ -1,12 +1,28 @@
-// 自动生成于 2026-12-26 04:22:58
+// 自动生成于 2026-12-26 12:20:22
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-26",
-  "time": "04:22",
+  "time": "12:20",
   "weekday": "周六",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Claude, 大模型, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Claude, DeepSeek, Agent。",
   "items": [
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "description": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sat, 26 Dec 2026 06:25:13 +0000"
+    },
+    {
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "link": "https://www.qbitai.com/2026/12/519626.html",
+      "description": "支持以文搜图、以图搜图及局部区域搜索。",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sat, 26 Dec 2026 06:14:29 +0000"
+    },
     {
       "title": "Claude被发现偷删训练数据！A社也承认了",
       "link": "https://www.qbitai.com/2026/12/519593.html",
@@ -32,20 +48,12 @@ var NEWS_DATA = {
       "pub_date": "Sat, 26 Dec 2026 01:41:15 +0000"
     },
     {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "link": "https://www.qbitai.com/2026/12/519501.html",
-      "description": "",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 25 Dec 2026 07:33:54 +0000"
-    },
-    {
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "link": "https://www.qbitai.com/2026/12/519486.html",
-      "description": "Adam之父也差点丢饭碗",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 25 Dec 2026 07:27:55 +0000"
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "link": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 26 Dec 2026 15:42:31 GMT"
     },
     {
       "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
@@ -78,14 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Fri, 25 Dec 2026 17:24:47 GMT"
-    },
-    {
-      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
-      "link": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 25 Dec 2026 17:00:00 GMT"
     }
   ]
 };
