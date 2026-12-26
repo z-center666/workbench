@@ -1,12 +1,36 @@
-// 自动生成于 2026-12-25 22:25:01
+// 自动生成于 2026-12-26 04:22:58
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-25",
-  "time": "22:25",
-  "weekday": "周五",
-  "total": 9,
-  "briefing": "今日共抓取 9 条 AI 相关新闻，来源: 量子位(5条), InfoQ(4条)。 热点关键词: GPT, OpenAI, 大模型, Agent。",
+  "date": "2026-12-26",
+  "time": "04:22",
+  "weekday": "周六",
+  "total": 10,
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Claude, 大模型, Agent。",
   "items": [
+    {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "description": "Claude此前就被质疑故意搞砸AI研究",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sat, 26 Dec 2026 01:57:19 +0000"
+    },
+    {
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "link": "https://www.qbitai.com/2026/12/519541.html",
+      "description": "6.3 Astra薅羊毛，薅了个寂寞",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sat, 26 Dec 2026 01:53:26 +0000"
+    },
+    {
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/519504.html",
+      "description": "产业AI走向去中心化",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Sat, 26 Dec 2026 01:41:15 +0000"
+    },
     {
       "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
       "link": "https://www.qbitai.com/2026/12/519501.html",
@@ -24,28 +48,20 @@ var NEWS_DATA = {
       "pub_date": "Fri, 25 Dec 2026 07:27:55 +0000"
     },
     {
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "link": "https://www.qbitai.com/2026/12/519436.html",
-      "description": "模型、MCP、Agent三大网关合一",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 25 Dec 2026 06:04:38 +0000"
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "link": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 26 Dec 2026 10:01:14 GMT"
     },
     {
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "link": "https://www.qbitai.com/2026/12/519396.html",
-      "description": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 25 Dec 2026 03:44:33 +0000"
-    },
-    {
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "link": "https://www.qbitai.com/2026/12/519354.html",
-      "description": "17个Agent，自己把婚结了、娃养了",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Fri, 25 Dec 2026 01:13:15 +0000"
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "link": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sat, 26 Dec 2026 10:00:00 GMT"
     },
     {
       "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
@@ -70,14 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Fri, 25 Dec 2026 17:00:00 GMT"
-    },
-    {
-      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
-      "link": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 25 Dec 2026 16:13:46 GMT"
     }
   ]
 };
