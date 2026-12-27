@@ -1,11 +1,11 @@
-// 自动生成于 2026-12-26 21:19:35
+// 自动生成于 2026-12-27 04:00:33
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-26",
-  "time": "21:19",
-  "weekday": "周六",
+  "date": "2026-12-27",
+  "time": "04:00",
+  "weekday": "周日",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Claude, DeepSeek, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: GPT, Claude, DeepSeek, 智能体, Agent。",
   "items": [
     {
       "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
@@ -48,6 +48,22 @@ var NEWS_DATA = {
       "pub_date": "Sat, 26 Dec 2026 01:41:15 +0000"
     },
     {
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "link": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 27 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Sun, 27 Dec 2026 10:00:00 GMT"
+    },
+    {
       "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
       "link": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
@@ -70,22 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Sat, 26 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "link": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 25 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
-      "link": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Fri, 25 Dec 2026 17:24:47 GMT"
     }
   ]
 };
