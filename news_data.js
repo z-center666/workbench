@@ -1,51 +1,83 @@
-// 自动生成于 2026-12-28 04:31:17
+// 自动生成于 2026-12-28 15:27:38
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-28",
-  "time": "04:31",
+  "time": "15:27",
   "weekday": "周一",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Claude, OpenAI, 智能体, Agent, RAG。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, OpenAI, 大模型, 智能体, Agent。",
   "items": [
     {
-      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-      "link": "https://www.qbitai.com/2026/12/519794.html",
-      "description": "AI正式进入许愿创作时代",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "link": "https://www.qbitai.com/2026/12/519945.html",
+      "description": "巨头集体拉闸",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Sun, 27 Dec 2026 04:35:02 +0000"
+      "pub_date": "Mon, 28 Dec 2026 07:32:44 +0000"
     },
     {
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "link": "https://www.qbitai.com/2026/12/519778.html",
-      "description": "神经网络只是通向AGI的「脚手架」吗？",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "link": "https://www.qbitai.com/2026/12/519897.html",
+      "description": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Sun, 27 Dec 2026 04:32:38 +0000"
+      "pub_date": "Mon, 28 Dec 2026 05:51:57 +0000"
     },
     {
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "link": "https://www.qbitai.com/2026/12/519770.html",
-      "description": "终极目标是亲手下架Claude Code",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "link": "https://www.qbitai.com/2026/12/519893.html",
+      "description": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Sun, 27 Dec 2026 02:20:08 +0000"
+      "pub_date": "Mon, 28 Dec 2026 03:59:39 +0000"
     },
     {
-      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "link": "https://www.qbitai.com/2026/12/519757.html",
-      "description": "张量的欧几里得几何",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "link": "https://www.qbitai.com/2026/12/519889.html",
+      "description": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Sun, 27 Dec 2026 02:15:14 +0000"
+      "pub_date": "Mon, 28 Dec 2026 02:58:09 +0000"
     },
     {
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "link": "https://www.qbitai.com/2026/12/519737.html",
-      "description": "一场AI之外的创业潮，已悄然展开",
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "link": "https://www.qbitai.com/2026/12/519877.html",
+      "description": "6天时间，从弱BSD干到强BSD",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Sat, 26 Dec 2026 13:50:45 +0000"
+      "pub_date": "Mon, 28 Dec 2026 00:37:34 +0000"
+    },
+    {
+      "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
+      "link": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Mon, 28 Dec 2026 18:36:52 GMT"
+    },
+    {
+      "title": "2026企业级Agent实战案例精选",
+      "link": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Mon, 28 Dec 2026 17:26:04 GMT"
+    },
+    {
+      "title": "AI 时代技术团队独有的人类优势",
+      "link": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Mon, 28 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+      "link": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Mon, 28 Dec 2026 13:00:00 GMT"
     },
     {
       "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
@@ -54,38 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Mon, 28 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
-      "link": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Mon, 28 Dec 2026 11:15:36 GMT"
-    },
-    {
-      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
-      "link": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sun, 27 Dec 2026 20:26:01 GMT"
-    },
-    {
-      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
-      "link": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sun, 27 Dec 2026 20:21:43 GMT"
-    },
-    {
-      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
-      "link": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sun, 27 Dec 2026 11:00:00 GMT"
     }
   ]
 };
