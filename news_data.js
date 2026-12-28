@@ -1,9 +1,9 @@
-// 自动生成于 2026-12-27 21:50:35
+// 自动生成于 2026-12-28 04:31:17
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-27",
-  "time": "21:50",
-  "weekday": "周日",
+  "date": "2026-12-28",
+  "time": "04:31",
+  "weekday": "周一",
   "total": 10,
   "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Claude, OpenAI, 智能体, Agent, RAG。",
   "items": [
@@ -48,6 +48,22 @@ var NEWS_DATA = {
       "pub_date": "Sat, 26 Dec 2026 13:50:45 +0000"
     },
     {
+      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "link": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Mon, 28 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "link": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Mon, 28 Dec 2026 11:15:36 GMT"
+    },
+    {
       "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
       "link": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
@@ -70,22 +86,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Sun, 27 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
-      "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sun, 27 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "link": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Sat, 26 Dec 2026 15:42:31 GMT"
     }
   ]
 };
