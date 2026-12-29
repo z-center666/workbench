@@ -1,12 +1,36 @@
-// 自动生成于 2026-12-29 01:26:49
+// 自动生成于 2026-12-29 14:27:56
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-29",
-  "time": "01:26",
+  "time": "14:27",
   "weekday": "周二",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, OpenAI, 大模型, 智能体, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Gemini, DeepSeek, OpenAI, Agent。",
   "items": [
+    {
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "link": "https://www.qbitai.com/2026/12/520025.html",
+      "description": "国产算力快速适配",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 29 Dec 2026 06:47:36 +0000"
+    },
+    {
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "link": "https://www.qbitai.com/2026/12/520014.html",
+      "description": "OpenAI又把编程门槛打下来了！",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 29 Dec 2026 04:56:02 +0000"
+    },
+    {
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "link": "https://www.qbitai.com/2026/12/519988.html",
+      "description": "“Agent一天，地上一年”",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 29 Dec 2026 02:51:21 +0000"
+    },
     {
       "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
       "link": "https://www.qbitai.com/2026/12/519945.html",
@@ -24,68 +48,44 @@ var NEWS_DATA = {
       "pub_date": "Mon, 28 Dec 2026 05:51:57 +0000"
     },
     {
-      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-      "link": "https://www.qbitai.com/2026/12/519893.html",
-      "description": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 28 Dec 2026 03:59:39 +0000"
-    },
-    {
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "link": "https://www.qbitai.com/2026/12/519889.html",
-      "description": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 28 Dec 2026 02:58:09 +0000"
-    },
-    {
-      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
-      "link": "https://www.qbitai.com/2026/12/519877.html",
-      "description": "6天时间，从弱BSD干到强BSD",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 28 Dec 2026 00:37:34 +0000"
-    },
-    {
-      "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
-      "link": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
+      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
+      "link": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 28 Dec 2026 18:36:52 GMT"
+      "pub_date": "Tue, 29 Dec 2026 17:15:11 GMT"
     },
     {
-      "title": "2026企业级Agent实战案例精选",
-      "link": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article",
+      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+      "link": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 28 Dec 2026 17:26:04 GMT"
+      "pub_date": "Tue, 29 Dec 2026 16:11:28 GMT"
     },
     {
-      "title": "AI 时代技术团队独有的人类优势",
-      "link": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
+      "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+      "link": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 28 Dec 2026 14:00:00 GMT"
+      "pub_date": "Tue, 29 Dec 2026 13:08:01 GMT"
     },
     {
-      "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
-      "link": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "link": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 28 Dec 2026 13:00:00 GMT"
+      "pub_date": "Tue, 29 Dec 2026 12:00:00 GMT"
     },
     {
-      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
-      "link": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+      "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+      "link": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Mon, 28 Dec 2026 12:00:00 GMT"
+      "pub_date": "Tue, 29 Dec 2026 11:47:47 GMT"
     }
   ]
 };
