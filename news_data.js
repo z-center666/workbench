@@ -1,12 +1,44 @@
-// 自动生成于 2026-12-30 04:45:09
+// 自动生成于 2026-12-30 13:36:14
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-30",
-  "time": "04:45",
+  "time": "13:36",
   "weekday": "周三",
   "total": 10,
-  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Claude, Gemini, DeepSeek, OpenAI, Agent。",
+  "briefing": "今日共抓取 10 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条)。 热点关键词: Claude, DeepSeek, OpenAI, 大模型, 智能体。",
   "items": [
+    {
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "link": "https://www.qbitai.com/2026/12/520088.html",
+      "description": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Wed, 30 Dec 2026 06:13:28 +0000"
+    },
+    {
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "link": "https://www.qbitai.com/2026/12/520070.html",
+      "description": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 29 Dec 2026 09:43:52 +0000"
+    },
+    {
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "link": "https://www.qbitai.com/2026/12/520049.html",
+      "description": "连夜换上DeepSeek",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 29 Dec 2026 09:20:50 +0000"
+    },
+    {
+      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+      "link": "https://www.qbitai.com/2026/12/520043.html",
+      "description": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Tue, 29 Dec 2026 07:58:20 +0000"
+    },
     {
       "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
       "link": "https://www.qbitai.com/2026/12/520025.html",
@@ -16,76 +48,44 @@ var NEWS_DATA = {
       "pub_date": "Tue, 29 Dec 2026 06:47:36 +0000"
     },
     {
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-      "link": "https://www.qbitai.com/2026/12/520014.html",
-      "description": "OpenAI又把编程门槛打下来了！",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 29 Dec 2026 04:56:02 +0000"
-    },
-    {
-      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-      "link": "https://www.qbitai.com/2026/12/519988.html",
-      "description": "“Agent一天，地上一年”",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Tue, 29 Dec 2026 02:51:21 +0000"
-    },
-    {
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "link": "https://www.qbitai.com/2026/12/519945.html",
-      "description": "巨头集体拉闸",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 28 Dec 2026 07:32:44 +0000"
-    },
-    {
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "link": "https://www.qbitai.com/2026/12/519897.html",
-      "description": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
-      "source": "量子位",
-      "category": "AI",
-      "pub_date": "Mon, 28 Dec 2026 05:51:57 +0000"
-    },
-    {
-      "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
-      "link": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+      "link": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 30 Dec 2026 11:04:22 GMT"
+      "pub_date": "Wed, 30 Dec 2026 20:30:14 GMT"
     },
     {
-      "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
-      "link": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
+      "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
+      "link": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Wed, 30 Dec 2026 11:00:59 GMT"
+      "pub_date": "Wed, 30 Dec 2026 18:31:13 GMT"
     },
     {
-      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
-      "link": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&utm_medium=article",
+      "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
+      "link": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 29 Dec 2026 17:15:11 GMT"
+      "pub_date": "Wed, 30 Dec 2026 18:15:58 GMT"
     },
     {
-      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
-      "link": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
+      "link": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 29 Dec 2026 16:11:28 GMT"
+      "pub_date": "Wed, 30 Dec 2026 18:07:40 GMT"
     },
     {
-      "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
-      "link": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
+      "title": "AI 说“做完了”，客户凭什么付钱？",
+      "link": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
       "source": "InfoQ",
       "category": "技术",
-      "pub_date": "Tue, 29 Dec 2026 13:08:01 GMT"
+      "pub_date": "Wed, 30 Dec 2026 17:16:40 GMT"
     }
   ]
 };
