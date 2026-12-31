@@ -1,8 +1,8 @@
-// 自动生成于 2026-12-31 13:49:51
+// 自动生成于 2026-12-31 23:05:32
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
   "date": "2026-12-31",
-  "time": "13:49",
+  "time": "23:05",
   "weekday": "周四",
   "total": 14,
   "briefing": "今日共抓取 14 条 AI 相关新闻，来源: InfoQ(5条), 极客公园(5条), 量子位(4条)。 热点关键词: GPT, Claude, DeepSeek, OpenAI, 智能体。",
@@ -40,6 +40,14 @@ var NEWS_DATA = {
       "pub_date": "Tue, 29 Dec 2026 09:43:52 +0000"
     },
     {
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "link": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Thu, 31 Dec 2026 22:53:46 GMT"
+    },
+    {
       "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
       "link": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
       "description": "点击查看原文>",
@@ -70,14 +78,6 @@ var NEWS_DATA = {
       "source": "InfoQ",
       "category": "技术",
       "pub_date": "Thu, 31 Dec 2026 18:16:37 GMT"
-    },
-    {
-      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
-      "link": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 31 Dec 2026 18:08:15 GMT"
     },
     {
       "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
