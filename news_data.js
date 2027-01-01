@@ -1,43 +1,67 @@
-// 自动生成于 2026-12-31 23:05:32
+// 自动生成于 2027-01-01 05:07:46
 // 由 fetch_news.py 生成，请勿手动编辑
 var NEWS_DATA = {
-  "date": "2026-12-31",
-  "time": "23:05",
-  "weekday": "周四",
-  "total": 14,
-  "briefing": "今日共抓取 14 条 AI 相关新闻，来源: InfoQ(5条), 极客公园(5条), 量子位(4条)。 热点关键词: GPT, Claude, DeepSeek, OpenAI, 智能体。",
+  "date": "2027-01-01",
+  "time": "05:07",
+  "weekday": "周五",
+  "total": 15,
+  "briefing": "今日共抓取 15 条 AI 相关新闻，来源: 量子位(5条), InfoQ(5条), 极客公园(5条)。 热点关键词: GPT, Claude, OpenAI, 大模型, 智能体。",
   "items": [
     {
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "link": "https://www.qbitai.com/2026/12/520277.html",
-      "description": "",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "description": "模型能力用于新的行业作业任务",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Thu, 31 Dec 2026 03:41:23 +0000"
+      "pub_date": "Thu, 31 Dec 2026 08:16:03 +0000"
     },
     {
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "link": "https://www.qbitai.com/2026/12/520260.html",
-      "description": "让前沿模型真正服务于生产",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "description": "「我们真是一群弱智。」",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Thu, 31 Dec 2026 03:16:53 +0000"
+      "pub_date": "Thu, 31 Dec 2026 08:08:17 +0000"
     },
     {
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "link": "https://www.qbitai.com/2026/12/520088.html",
-      "description": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "link": "https://www.qbitai.com/2026/12/520392.html",
+      "description": "唐诗、宋词、元曲、明清小说、AI短剧。",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Wed, 30 Dec 2026 06:13:28 +0000"
+      "pub_date": "Thu, 31 Dec 2026 07:51:19 +0000"
     },
     {
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "link": "https://www.qbitai.com/2026/12/520070.html",
-      "description": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "link": "https://www.qbitai.com/2026/12/520348.html",
+      "description": "时空稀疏视觉大模型XeeAGI，面世了",
       "source": "量子位",
       "category": "AI",
-      "pub_date": "Tue, 29 Dec 2026 09:43:52 +0000"
+      "pub_date": "Thu, 31 Dec 2026 07:40:32 +0000"
+    },
+    {
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "link": "https://www.qbitai.com/2026/12/520322.html",
+      "description": "连10后都进命题组了",
+      "source": "量子位",
+      "category": "AI",
+      "pub_date": "Thu, 31 Dec 2026 06:30:02 +0000"
+    },
+    {
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "link": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Fri, 01 Jan 2027 11:00:00 GMT"
+    },
+    {
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "link": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "description": "点击查看原文>",
+      "source": "InfoQ",
+      "category": "技术",
+      "pub_date": "Fri, 01 Jan 2027 00:12:00 GMT"
     },
     {
       "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
@@ -64,20 +88,12 @@ var NEWS_DATA = {
       "pub_date": "Thu, 31 Dec 2026 19:18:24 GMT"
     },
     {
-      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
-      "link": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 31 Dec 2026 19:04:31 GMT"
-    },
-    {
-      "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
-      "link": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
-      "description": "点击查看原文>",
-      "source": "InfoQ",
-      "category": "技术",
-      "pub_date": "Thu, 31 Dec 2026 18:16:37 GMT"
+      "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+      "link": "http://www.geekpark.net/news/376244",
+      "description": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成\nSpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。\n已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，并用 Grok 账",
+      "source": "极客公园",
+      "category": "科技",
+      "pub_date": "Fri, 01 Jan 2027 08:44:12 +0800"
     },
     {
       "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
@@ -110,14 +126,6 @@ var NEWS_DATA = {
       "source": "极客公园",
       "category": "科技",
       "pub_date": "Wed, 30 Dec 2026 11:24:28 +0800"
-    },
-    {
-      "title": "实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口",
-      "link": "http://www.geekpark.net/news/376140",
-      "description": "头图来源：Kimi 公众号\n&nbsp;\n前段时间，月之暗面要发 Flash 模型的消息一直在传，开发者圈里也有内测的消息。\n今天上午，月之暗面正式通过 Kimi 公众号和官方博客发布 K3.2 Flash，这也是其第一款 Flash 模型。\n模型支持 100 万 token 上下文，原生支持图片和视频输入；国内 API 定价为每百万 token 输入 2 元、输出 8 元，缓存",
-      "source": "极客公园",
-      "category": "科技",
-      "pub_date": "Wed, 30 Dec 2026 11:22:05 +0800"
     }
   ]
 };
